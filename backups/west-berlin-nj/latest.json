@@ -69098,7 +69098,7 @@
       "id": "2829fce21bbc8351",
       "ghlOpportunityId": "z751jFZe70lfXrcOH9wQ",
       "upsells": [],
-      "status": "pending",
+      "status": "no_show",
       "completed": false,
       "paid": false,
       "closedAt": "2026-11-19T23:34:05.897Z",
@@ -69130,7 +69130,10 @@
           "t": "DG 2012 Kia Optima S+RTINT 299-60depo",
           "at": "2026-11-21T19:09:17.501Z"
         }
-      ]
+      ],
+      "arrivedByComplete": false,
+      "endedAt": "2026-12-03T17:48:17.729Z",
+      "missedTextAt": "2026-12-03T17:48:17.730Z"
     },
     {
       "id": "2c54c79149d739bb",
@@ -73895,7 +73898,7 @@
       "id": "845d3a812e623017",
       "ghlOpportunityId": "kfzjQE71lNabR7ZMtke1",
       "upsells": [],
-      "status": "pending",
+      "status": "arrived",
       "completed": false,
       "paid": false,
       "closedAt": "2026-11-25T23:10:45.648Z",
@@ -73928,7 +73931,8 @@
       "titleDeposit": 70,
       "siblingPriced": false,
       "syncedFromGHL": true,
-      "ghlValue": 299
+      "ghlValue": 299,
+      "arrivedByComplete": false
     },
     {
       "id": "0882b608f7711bac",
@@ -74317,7 +74321,16 @@
     {
       "id": "dee86b60493eeb59",
       "ghlOpportunityId": "l82fenx5ZM32k7wSVBun",
-      "upsells": [],
+      "upsells": [
+        {
+          "id": "ca9688083fedf59f",
+          "name": "Nano",
+          "price": 100,
+          "employeeId": null,
+          "managerId": "791dee90ad560e70",
+          "salesRepId": null
+        }
+      ],
       "status": "arrived",
       "completed": false,
       "paid": false,
@@ -78155,7 +78168,7 @@
       "closedAt": "2026-11-30T23:36:16.230Z",
       "closedAtSource": "tracker",
       "closeApptDate": "2026-12-07T21:00:00.000Z",
-      "date": "2026-12-08T20:00:00.000Z",
+      "date": "2026-12-09T21:00:00.000Z",
       "ghlAppointmentId": "LN0OXx5rFCDhmxABoS21",
       "customerName": "Greg C",
       "customerPhone": "(609) 820-2235",
@@ -82127,7 +82140,51 @@
       "titlePrice": 185,
       "titleDeposit": 60,
       "siblingPriced": false,
-      "syncedFromGHL": true
+      "syncedFromGHL": true,
+      "ghlValue": 185
+    },
+    {
+      "id": "22a2dd3bd05e852a",
+      "ghlOpportunityId": "VweGnc2cVUpm3aJK7DCi",
+      "upsells": [],
+      "status": "pending",
+      "completed": false,
+      "paid": false,
+      "closedAt": "2026-12-03T17:57:28.254Z",
+      "closedAtSource": "tracker",
+      "closeApptDate": "2026-12-17T16:00:00.000Z",
+      "date": "2026-12-17T16:00:00.000Z",
+      "ghlAppointmentId": "7pMA7sHz0i7XkUoCKgjY",
+      "customerName": "Agye Se Etuo",
+      "customerPhone": "(609) 377-7881",
+      "customerEmail": "",
+      "contactId": "VweGnc2cVUpm3aJK7DCi",
+      "car": "DG 2008 Honda Civic AllAroundTINT&RemovalBackwindshield 400-60depo",
+      "employeeIds": [],
+      "employeeNames": "Unassigned",
+      "salesRepId": "d160346301cc8a3f",
+      "salesRepName": "Dmitriy Gumenyuk",
+      "isWalkIn": false,
+      "baseService": "Window Tint",
+      "basePrice": 400,
+      "priceSource": "title",
+      "calendarId": null,
+      "priceMismatchDismissed": false,
+      "titleLog": [
+        {
+          "t": "DG 2008 Honda Civic AllAroundTINT&RemovalBackwindshield 400-60depo ",
+          "at": "2026-12-03T17:57:28.254Z"
+        },
+        {
+          "t": "DG 2008 Honda Civic AllAroundTINT&RemovalBackwindshield 400-60depo",
+          "at": "2026-12-03T18:05:23.391Z"
+        }
+      ],
+      "titlePrice": 400,
+      "titleDeposit": 60,
+      "siblingPriced": false,
+      "syncedFromGHL": true,
+      "ghlValue": 400
     }
   ],
   "ownerPinHash": "477e2d13152129e72c4a47a5abed06ce422daff2ca0e99d33bc527477effee34",
@@ -82195,6 +82252,452 @@
     }
   ],
   "debugLog": [
+    {
+      "receivedAt": "2026-12-03T18:10:01.090Z",
+      "endpoint": "sync",
+      "matchedSaleId": "475001cfc331f444",
+      "before": {
+        "basePrice": 350,
+        "salesRepName": "Dmitriy Gumenyuk"
+      },
+      "after": {
+        "basePrice": 350,
+        "salesRepName": "Dmitriy Gumenyuk"
+      },
+      "body": {
+        "Street address": "",
+        "How many years of professional window tint experience do you have?": "",
+        "When are you looking to book our $299 Window Tint Special? (SIDES + REAR)": "",
+        "When are you planning to get the work done?": "",
+        "What type of dent repair do you need?": "",
+        "Why do you want to work in the auto styling industry? (Window Tinting)": "",
+        "What's your previous experience with ceramic coating? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
+        "Year, Make, Model of the vehicle.": "2017 BMW 340i",
+        "Where is the damage located on your vehicle?": "",
+        "How many years of professional ceramic coating experience do you have?": "",
+        "What's your previous experience with tint? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
+        "contact_id": "jrap7JWMAtplbfFLjlBQ",
+        "first_name": "Greg",
+        "last_name": "C",
+        "full_name": "Greg C",
+        "email": "gregorycappello21@gmail.com",
+        "phone": "+16098202235",
+        "tags": "tint,hp fresh,hp sbn auto styling nj",
+        "country": "US",
+        "date_created": "2026-11-09T19:18:37.669Z",
+        "contact_source": "Facebook",
+        "full_address": "",
+        "contact_type": "lead",
+        "opportunity_name": "Greg C | ",
+        "status": "won",
+        "lead_value": 299,
+        "opportunity_source": "Facebook",
+        "source": "Facebook",
+        "pipleline_stage": "Booked W Deposit",
+        "pipeline_id": "MkTi1vHtyLoINfz0GzZh",
+        "id": "TkzFSJCyC7EN8t9pWnrG",
+        "pipeline_name": "Main Pipeline",
+        "location": {
+          "name": "SBN Auto Styling NJ",
+          "address": "432 Kelley Drive",
+          "city": "Berlin Township",
+          "state": "NJ",
+          "country": "US",
+          "postalCode": "08091",
+          "fullAddress": "432 Kelley Drive, Berlin Township NJ 08091",
+          "id": "aM3aPgbGfPiuofGw5tO4"
+        },
+        "workflow": {
+          "id": "f9c42570-b34f-4905-a91f-2e677e1b9c0e",
+          "name": "Ceramic Coating - Price/Rep Sync"
+        },
+        "triggerData": {},
+        "contact": {
+          "attributionSource": {
+            "sessionSource": "Paid Social",
+            "mediumId": "2463146954098159",
+            "medium": "facebook",
+            "formId": "2463146954098159",
+            "formName": "window tint 299",
+            "campaign": "window tint ABO",
+            "utm_campaign": "window tint ABO",
+            "campaignId": "120257561128010011",
+            "utmMedium": "Cars coming in and out 299 ABO",
+            "utmContent": "Cars coming in and out 299 ABO",
+            "adSetId": "120257561127820011",
+            "adId": "120257561128090011",
+            "utmSource": "facebook",
+            "source": "facebook",
+            "referrer": "",
+            "keyword": null,
+            "adSource": "facebook"
+          },
+          "lastAttributionSource": {
+            "sessionSource": "Paid Social",
+            "mediumId": "2463146954098159",
+            "medium": "facebook",
+            "formId": "2463146954098159",
+            "formName": "window tint 299",
+            "campaign": "window tint ABO",
+            "utm_campaign": "window tint ABO",
+            "campaignId": "120257561128010011",
+            "utmMedium": "Cars coming in and out 299 ABO",
+            "utmContent": "Cars coming in and out 299 ABO",
+            "adSetId": "120257561127820011",
+            "adId": "120257561128090011",
+            "utmSource": "facebook",
+            "source": "facebook",
+            "referrer": "",
+            "keyword": null,
+            "adSource": "facebook"
+          }
+        },
+        "attributionSource": {},
+        "customData": {
+          "basePrice": "299",
+          "salesRepName": "",
+          "contactId": "jrap7JWMAtplbfFLjlBQ"
+        }
+      }
+    },
+    {
+      "receivedAt": "2026-12-03T17:58:34.267Z",
+      "endpoint": "sync",
+      "matchedSaleId": "22a2dd3bd05e852a",
+      "before": {
+        "basePrice": 400,
+        "salesRepName": "Dmitriy Gumenyuk"
+      },
+      "after": {
+        "basePrice": 400,
+        "salesRepName": "Dmitriy Gumenyuk"
+      },
+      "body": {
+        "Street address": "",
+        "How many years of professional window tint experience do you have?": "",
+        "When are you looking to book our $299 Window Tint Special? (SIDES + REAR)": "",
+        "When are you planning to get the work done?": "",
+        "What type of dent repair do you need?": "",
+        "Why do you want to work in the auto styling industry? (Window Tinting)": "",
+        "What's your previous experience with ceramic coating? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
+        "Year, Make, Model of the vehicle.": "2008 honda civic",
+        "Where is the damage located on your vehicle?": "",
+        "How many years of professional ceramic coating experience do you have?": "",
+        "What's your previous experience with tint? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
+        "contact_id": "VweGnc2cVUpm3aJK7DCi",
+        "first_name": "Agye",
+        "last_name": "Se Etuo",
+        "full_name": "Agye Se Etuo",
+        "email": "kwamephoto@gmail.com",
+        "phone": "+16093777881",
+        "tags": "tint,hp fresh,hp sbn auto styling nj",
+        "country": "US",
+        "date_created": "2026-12-03T06:43:32.514Z",
+        "contact_source": "Facebook",
+        "full_address": "",
+        "contact_type": "lead",
+        "opportunity_name": "Agye Se Etuo | ",
+        "status": "won",
+        "lead_value": 400,
+        "opportunity_source": "Facebook",
+        "source": "Facebook",
+        "pipleline_stage": "Booked W Deposit",
+        "pipeline_id": "MkTi1vHtyLoINfz0GzZh",
+        "id": "d9FaT186AgJ750vI59ty",
+        "pipeline_name": "Main Pipeline",
+        "user": {
+          "firstName": "Dmitriy",
+          "lastName": "Gumenyuk",
+          "email": "dmitriygvb@gmail.com",
+          "phone": "+18562390185"
+        },
+        "owner": "Dmitriy Gumenyuk",
+        "location": {
+          "name": "SBN Auto Styling NJ",
+          "address": "432 Kelley Drive",
+          "city": "Berlin Township",
+          "state": "NJ",
+          "country": "US",
+          "postalCode": "08091",
+          "fullAddress": "432 Kelley Drive, Berlin Township NJ 08091",
+          "id": "aM3aPgbGfPiuofGw5tO4"
+        },
+        "workflow": {
+          "id": "f9c42570-b34f-4905-a91f-2e677e1b9c0e",
+          "name": "Ceramic Coating - Price/Rep Sync"
+        },
+        "triggerData": {},
+        "contact": {
+          "attributionSource": {
+            "sessionSource": "Paid Social",
+            "mediumId": "1132988729106051",
+            "medium": "facebook",
+            "formId": "1132988729106051",
+            "formName": "window tint 199 diddy ceramic",
+            "campaign": "window tint ABO",
+            "utm_campaign": "window tint ABO",
+            "campaignId": "120257561128010011",
+            "utmMedium": "rn for this black friday im doing the craziest special of all time 199",
+            "utmContent": "rn for this black friday im doing the craziest special of all time 199",
+            "adSetId": "120257815843650011",
+            "adId": "120257815843660011",
+            "utmSource": "facebook",
+            "source": "facebook",
+            "referrer": "",
+            "keyword": null,
+            "adSource": "facebook"
+          },
+          "lastAttributionSource": {
+            "sessionSource": "Paid Social",
+            "mediumId": "1132988729106051",
+            "medium": "facebook",
+            "formId": "1132988729106051",
+            "formName": "window tint 199 diddy ceramic",
+            "campaign": "window tint ABO",
+            "utm_campaign": "window tint ABO",
+            "campaignId": "120257561128010011",
+            "utmMedium": "rn for this black friday im doing the craziest special of all time 199",
+            "utmContent": "rn for this black friday im doing the craziest special of all time 199",
+            "adSetId": "120257815843650011",
+            "adId": "120257815843660011",
+            "utmSource": "facebook",
+            "source": "facebook",
+            "referrer": "",
+            "keyword": null,
+            "adSource": "facebook"
+          }
+        },
+        "attributionSource": {},
+        "customData": {
+          "basePrice": "400",
+          "salesRepName": "Dmitriy Gumenyuk",
+          "contactId": "VweGnc2cVUpm3aJK7DCi"
+        }
+      }
+    },
+    {
+      "receivedAt": "2026-12-03T17:57:28.373Z",
+      "endpoint": "sync",
+      "matchedSaleId": "22a2dd3bd05e852a",
+      "before": {
+        "basePrice": 400,
+        "salesRepName": "Dmitriy Gumenyuk"
+      },
+      "after": {
+        "basePrice": 400,
+        "salesRepName": "Dmitriy Gumenyuk"
+      },
+      "body": {
+        "Street address": "",
+        "How many years of professional window tint experience do you have?": "",
+        "When are you looking to book our $299 Window Tint Special? (SIDES + REAR)": "",
+        "When are you planning to get the work done?": "",
+        "What type of dent repair do you need?": "",
+        "Why do you want to work in the auto styling industry? (Window Tinting)": "",
+        "What's your previous experience with ceramic coating? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
+        "Year, Make, Model of the vehicle.": "2008 honda civic",
+        "Where is the damage located on your vehicle?": "",
+        "How many years of professional ceramic coating experience do you have?": "",
+        "What's your previous experience with tint? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
+        "contact_id": "VweGnc2cVUpm3aJK7DCi",
+        "first_name": "Agye",
+        "last_name": "Se Etuo",
+        "full_name": "Agye Se Etuo",
+        "email": "kwamephoto@gmail.com",
+        "phone": "+16093777881",
+        "tags": "tint,hp fresh,hp sbn auto styling nj",
+        "country": "US",
+        "date_created": "2026-12-03T06:43:32.514Z",
+        "contact_source": "Facebook",
+        "full_address": "",
+        "contact_type": "lead",
+        "opportunity_name": "Agye Se Etuo | ",
+        "status": "won",
+        "lead_value": 299,
+        "opportunity_source": "Facebook",
+        "source": "Facebook",
+        "pipleline_stage": "Booked W Deposit",
+        "pipeline_id": "MkTi1vHtyLoINfz0GzZh",
+        "id": "d9FaT186AgJ750vI59ty",
+        "pipeline_name": "Main Pipeline",
+        "location": {
+          "name": "SBN Auto Styling NJ",
+          "address": "432 Kelley Drive",
+          "city": "Berlin Township",
+          "state": "NJ",
+          "country": "US",
+          "postalCode": "08091",
+          "fullAddress": "432 Kelley Drive, Berlin Township NJ 08091",
+          "id": "aM3aPgbGfPiuofGw5tO4"
+        },
+        "workflow": {
+          "id": "f9c42570-b34f-4905-a91f-2e677e1b9c0e",
+          "name": "Ceramic Coating - Price/Rep Sync"
+        },
+        "triggerData": {},
+        "contact": {
+          "attributionSource": {
+            "sessionSource": "Paid Social",
+            "mediumId": "1132988729106051",
+            "medium": "facebook",
+            "formId": "1132988729106051",
+            "formName": "window tint 199 diddy ceramic",
+            "campaign": "window tint ABO",
+            "utm_campaign": "window tint ABO",
+            "campaignId": "120257561128010011",
+            "utmMedium": "rn for this black friday im doing the craziest special of all time 199",
+            "utmContent": "rn for this black friday im doing the craziest special of all time 199",
+            "adSetId": "120257815843650011",
+            "adId": "120257815843660011",
+            "utmSource": "facebook",
+            "source": "facebook",
+            "referrer": "",
+            "keyword": null,
+            "adSource": "facebook"
+          },
+          "lastAttributionSource": {
+            "sessionSource": "Paid Social",
+            "mediumId": "1132988729106051",
+            "medium": "facebook",
+            "formId": "1132988729106051",
+            "formName": "window tint 199 diddy ceramic",
+            "campaign": "window tint ABO",
+            "utm_campaign": "window tint ABO",
+            "campaignId": "120257561128010011",
+            "utmMedium": "rn for this black friday im doing the craziest special of all time 199",
+            "utmContent": "rn for this black friday im doing the craziest special of all time 199",
+            "adSetId": "120257815843650011",
+            "adId": "120257815843660011",
+            "utmSource": "facebook",
+            "source": "facebook",
+            "referrer": "",
+            "keyword": null,
+            "adSource": "facebook"
+          }
+        },
+        "attributionSource": {},
+        "customData": {
+          "basePrice": "299",
+          "salesRepName": "",
+          "contactId": "VweGnc2cVUpm3aJK7DCi"
+        }
+      }
+    },
+    {
+      "receivedAt": "2026-12-03T17:46:14.104Z",
+      "endpoint": "sync",
+      "matchedSaleId": "6fe57739f2a0c330",
+      "before": {
+        "basePrice": 185,
+        "salesRepName": "Dmitriy Gumenyuk"
+      },
+      "after": {
+        "basePrice": 185,
+        "salesRepName": "Dmitriy Gumenyuk"
+      },
+      "body": {
+        "Street address": "",
+        "How many years of professional window tint experience do you have?": "",
+        "When are you looking to book our $299 Window Tint Special? (SIDES + REAR)": "",
+        "When are you planning to get the work done?": "",
+        "What type of dent repair do you need?": "",
+        "Why do you want to work in the auto styling industry? (Window Tinting)": "",
+        "What's your previous experience with ceramic coating? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
+        "Year, Make, Model of the vehicle.": "2020 Chevy Trax, 2 front windows, and it has the 2 small windows as well, to match the rear.",
+        "Where is the damage located on your vehicle?": "",
+        "How many years of professional ceramic coating experience do you have?": "",
+        "What's your previous experience with tint? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
+        "contact_id": "zByMGF76GPDmwd23Ugel",
+        "first_name": "Matt",
+        "last_name": "Morrison",
+        "full_name": "Matt Morrison",
+        "email": "matthew.morrison59@yahoo.com",
+        "phone": "+16097071921",
+        "tags": "tint,hp sbn auto styling nj,hp aged,hp remove booked stage",
+        "country": "US",
+        "date_created": "2026-08-14T16:22:06.183Z",
+        "contact_source": "Facebook",
+        "full_address": "",
+        "contact_type": "lead",
+        "opportunity_name": "Matt Morrison",
+        "status": "open",
+        "lead_value": 185,
+        "opportunity_source": "Facebook",
+        "source": "Facebook",
+        "pipleline_stage": "Booked W Deposit",
+        "pipeline_id": "MkTi1vHtyLoINfz0GzZh",
+        "id": "iZAoGzVtvdKVtkCbhCE5",
+        "pipeline_name": "Main Pipeline",
+        "user": {
+          "firstName": "Dmitriy",
+          "lastName": "Gumenyuk",
+          "email": "dmitriygvb@gmail.com",
+          "phone": "+18562390185"
+        },
+        "owner": "Dmitriy Gumenyuk",
+        "location": {
+          "name": "SBN Auto Styling NJ",
+          "address": "432 Kelley Drive",
+          "city": "Berlin Township",
+          "state": "NJ",
+          "country": "US",
+          "postalCode": "08091",
+          "fullAddress": "432 Kelley Drive, Berlin Township NJ 08091",
+          "id": "aM3aPgbGfPiuofGw5tO4"
+        },
+        "workflow": {
+          "id": "f9c42570-b34f-4905-a91f-2e677e1b9c0e",
+          "name": "Ceramic Coating - Price/Rep Sync"
+        },
+        "triggerData": {},
+        "contact": {
+          "attributionSource": {
+            "sessionSource": "Paid Social",
+            "mediumId": "2463146954098159",
+            "medium": "facebook",
+            "formId": "2463146954098159",
+            "formName": "window tint 299",
+            "campaign": "window tint camp NJ",
+            "utm_campaign": "window tint camp NJ",
+            "campaignId": "120254638050750011",
+            "utmMedium": "ad set 1",
+            "utmContent": "you like hot interior 299",
+            "adSetId": "120254638050770011",
+            "adId": "120256166011790011",
+            "utmSource": "facebook",
+            "source": "facebook",
+            "referrer": "",
+            "keyword": null,
+            "adSource": "facebook"
+          },
+          "lastAttributionSource": {
+            "sessionSource": "Paid Social",
+            "mediumId": "1132988729106051",
+            "medium": "facebook",
+            "formId": "1132988729106051",
+            "formName": "window tint 199 diddy ceramic",
+            "campaign": "window tint ABO",
+            "utm_campaign": "window tint ABO",
+            "campaignId": "120257561128010011",
+            "utmMedium": "why you paying $500 dollars for tint when you can get it for 199",
+            "utmContent": "why you paying $500 dollars for tint when you can get it for 199 - Copy 3",
+            "adSetId": "120257605102890011",
+            "adId": "120257605116700011",
+            "utmSource": "facebook",
+            "source": "facebook",
+            "referrer": "",
+            "keyword": null,
+            "adSource": "facebook"
+          }
+        },
+        "attributionSource": {},
+        "customData": {
+          "basePrice": "185",
+          "salesRepName": "Dmitriy Gumenyuk",
+          "contactId": "zByMGF76GPDmwd23Ugel"
+        }
+      }
+    },
     {
       "receivedAt": "2026-12-03T17:43:59.411Z",
       "endpoint": "sync",
@@ -95822,436 +96325,6 @@
           "contactId": "vrXgoVENSAk0HoQmBZUG"
         }
       }
-    },
-    {
-      "receivedAt": "2026-12-03T14:26:45.772Z",
-      "endpoint": "sync",
-      "matchedSaleId": "66d29b64d87e1bfd",
-      "before": {
-        "basePrice": 650,
-        "salesRepName": "Dmitriy Gumenyuk"
-      },
-      "after": {
-        "basePrice": 650,
-        "salesRepName": "Dmitriy Gumenyuk"
-      },
-      "body": {
-        "Street address": "",
-        "How many years of professional window tint experience do you have?": "",
-        "When are you looking to book our $299 Window Tint Special? (SIDES + REAR)": "",
-        "When are you planning to get the work done?": "",
-        "What type of dent repair do you need?": "",
-        "Why do you want to work in the auto styling industry? (Window Tinting)": "",
-        "What's your previous experience with ceramic coating? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
-        "Year, Make, Model of the vehicle.": "2026 Tesla Midel Y",
-        "Where is the damage located on your vehicle?": "",
-        "How many years of professional ceramic coating experience do you have?": "",
-        "What's your previous experience with tint? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
-        "contact_id": "sN1qMS35DtLsD40y3mbe",
-        "first_name": "Tom",
-        "last_name": "McNelia",
-        "full_name": "Tom McNelia",
-        "email": "tmcnelia@comcast.net",
-        "phone": "+16092388112",
-        "tags": "coating",
-        "country": "US",
-        "date_created": "2026-11-22T12:56:37.782Z",
-        "contact_source": "Facebook",
-        "full_address": "",
-        "contact_type": "lead",
-        "opportunity_name": "Tom McNelia | ",
-        "status": "won",
-        "opportunity_source": "Facebook",
-        "source": "Facebook",
-        "pipleline_stage": "Booked W Deposit",
-        "pipeline_id": "MkTi1vHtyLoINfz0GzZh",
-        "id": "Xn311yr9PS9Q6XZUTD2J",
-        "pipeline_name": "Main Pipeline",
-        "user": {
-          "firstName": "Roman",
-          "lastName": "Goldovsky",
-          "email": "romangoldovsky@gmail.com",
-          "phone": "+12673998158"
-        },
-        "owner": "Roman Goldovsky",
-        "location": {
-          "name": "SBN Auto Styling NJ",
-          "address": "432 Kelley Drive",
-          "city": "Berlin Township",
-          "state": "NJ",
-          "country": "US",
-          "postalCode": "08091",
-          "fullAddress": "432 Kelley Drive, Berlin Township NJ 08091",
-          "id": "aM3aPgbGfPiuofGw5tO4"
-        },
-        "workflow": {
-          "id": "f9c42570-b34f-4905-a91f-2e677e1b9c0e",
-          "name": "Ceramic Coating - Price/Rep Sync"
-        },
-        "triggerData": {},
-        "contact": {
-          "attributionSource": {
-            "sessionSource": "Paid Social",
-            "mediumId": "868814779620228",
-            "medium": "facebook",
-            "formId": "868814779620228",
-            "formName": "499 10 year coatijng",
-            "campaign": "ceramic coating testing",
-            "utm_campaign": "ceramic coating testing",
-            "campaignId": "120255090573720011",
-            "utmMedium": "10 year 499",
-            "utmContent": "How long does it take to wash your car? 499",
-            "adSetId": "120255090573730011",
-            "adId": "120257749911380011",
-            "utmSource": "facebook",
-            "source": "facebook",
-            "referrer": "",
-            "keyword": null,
-            "adSource": "facebook"
-          },
-          "lastAttributionSource": {
-            "sessionSource": "Social media",
-            "medium": "facebook",
-            "mediumId": "40171129329200107",
-            "adId": null,
-            "utmContent": null,
-            "photoUrl": null,
-            "videoUrl": null,
-            "postId": null,
-            "productId": null,
-            "flowId": null,
-            "pSid": "40171129329200107"
-          }
-        },
-        "attributionSource": {},
-        "customData": {
-          "basePrice": "0",
-          "salesRepName": "Roman Goldovsky",
-          "contactId": "sN1qMS35DtLsD40y3mbe"
-        }
-      }
-    },
-    {
-      "receivedAt": "2026-12-03T14:19:15.664Z",
-      "endpoint": "sync",
-      "matchedSaleId": "1d7ee9b20b1276d7",
-      "before": {
-        "basePrice": 199,
-        "salesRepName": "Dmitriy Gumenyuk"
-      },
-      "after": {
-        "basePrice": 199,
-        "salesRepName": "Dmitriy Gumenyuk"
-      },
-      "body": {
-        "Street address": "",
-        "How many years of professional window tint experience do you have?": "",
-        "When are you looking to book our $299 Window Tint Special? (SIDES + REAR)": "ASAP (within 7 days)",
-        "When are you planning to get the work done?": "",
-        "What type of dent repair do you need?": "",
-        "Why do you want to work in the auto styling industry? (Window Tinting)": "",
-        "What's your previous experience with ceramic coating? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
-        "Year, Make, Model of the vehicle.": "2020 Kia Optima FE",
-        "Where is the damage located on your vehicle?": "",
-        "How many years of professional ceramic coating experience do you have?": "",
-        "What's your previous experience with tint? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
-        "contact_id": "B5xnklEWz5f2soBjHhA2",
-        "first_name": "Agbor",
-        "last_name": "Orock",
-        "full_name": "Agbor Orock",
-        "email": "a.orock1@yahoo.com",
-        "phone": "+12012143536",
-        "tags": "tint,hp fresh,hp sbn auto styling nj",
-        "country": "US",
-        "date_created": "2026-10-01T11:51:07.936Z",
-        "contact_source": "Facebook",
-        "full_address": "",
-        "contact_type": "lead",
-        "opportunity_name": "Agbor Orock | ",
-        "status": "won",
-        "lead_value": 299,
-        "opportunity_source": "Facebook",
-        "source": "Facebook",
-        "pipleline_stage": "Booked W Deposit",
-        "pipeline_id": "MkTi1vHtyLoINfz0GzZh",
-        "id": "uIHhbx13Lfk1eNY8YJcK",
-        "pipeline_name": "Main Pipeline",
-        "location": {
-          "name": "SBN Auto Styling NJ",
-          "address": "432 Kelley Drive",
-          "city": "Berlin Township",
-          "state": "NJ",
-          "country": "US",
-          "postalCode": "08091",
-          "fullAddress": "432 Kelley Drive, Berlin Township NJ 08091",
-          "id": "aM3aPgbGfPiuofGw5tO4"
-        },
-        "workflow": {
-          "id": "f9c42570-b34f-4905-a91f-2e677e1b9c0e",
-          "name": "Ceramic Coating - Price/Rep Sync"
-        },
-        "triggerData": {},
-        "contact": {
-          "attributionSource": {
-            "sessionSource": "Paid Social",
-            "mediumId": "1521577853048463",
-            "medium": "facebook",
-            "formId": "1521577853048463",
-            "formName": "window tint 299-copy",
-            "campaign": "window tint winners",
-            "utm_campaign": "window tint winners",
-            "campaignId": "120256836098080011",
-            "utmMedium": "this is no window tint, this is ceramic window tint 299 WINNER",
-            "utmContent": "this is no window tint, this is ceramic window tint 299 WINNER",
-            "adSetId": "120256836097920011",
-            "adId": "120256836097820011",
-            "utmSource": "facebook",
-            "source": "facebook",
-            "referrer": "",
-            "keyword": null,
-            "adSource": "facebook"
-          },
-          "lastAttributionSource": {
-            "sessionSource": "Social media",
-            "medium": "instagram",
-            "mediumId": "1068345482488075",
-            "adId": null,
-            "utmContent": null,
-            "photoUrl": null,
-            "videoUrl": null,
-            "postId": null,
-            "productId": null,
-            "flowId": null,
-            "igSid": "1068345482488075"
-          }
-        },
-        "attributionSource": {},
-        "customData": {
-          "basePrice": "299",
-          "salesRepName": "",
-          "contactId": "B5xnklEWz5f2soBjHhA2"
-        }
-      }
-    },
-    {
-      "receivedAt": "2026-12-03T13:25:10.397Z",
-      "endpoint": "sync",
-      "matchedSaleId": "586e1abe5d4c8cf7",
-      "before": {
-        "basePrice": 0,
-        "salesRepName": "Unassigned"
-      },
-      "after": {
-        "basePrice": 0,
-        "salesRepName": "Walk-in (needs closer assigned)"
-      },
-      "body": {
-        "contact_id": "uZA1pgUH8XLcGWbuCb6s",
-        "first_name": "Sam",
-        "last_name": "Miller",
-        "full_name": "Sam Miller",
-        "email": "smiller1016@gmail.com",
-        "phone": "+17326910664",
-        "tags": "hp fresh,hp sbn auto styling nj",
-        "country": "US",
-        "timezone": "America/New_York",
-        "date_created": "2026-12-03T13:19:37.676Z",
-        "contact_source": "Ceramic Coating Booking",
-        "full_address": "",
-        "contact_type": "lead",
-        "opportunity_name": "Sam Miller | ",
-        "status": "won",
-        "opportunity_source": "Ceramic Coating Booking",
-        "source": "Ceramic Coating Booking",
-        "pipleline_stage": "Booked W Deposit",
-        "pipeline_id": "MkTi1vHtyLoINfz0GzZh",
-        "id": "6FlKiIwTwWvyWqGOJpqi",
-        "pipeline_name": "Main Pipeline",
-        "user": {
-          "firstName": "Roman",
-          "lastName": "Goldovsky",
-          "email": "romangoldovsky@gmail.com",
-          "phone": "+12673998158"
-        },
-        "owner": "Roman Goldovsky",
-        "location": {
-          "name": "SBN Auto Styling NJ",
-          "address": "432 Kelley Drive",
-          "city": "Berlin Township",
-          "state": "NJ",
-          "country": "US",
-          "postalCode": "08091",
-          "fullAddress": "432 Kelley Drive, Berlin Township NJ 08091",
-          "id": "aM3aPgbGfPiuofGw5tO4"
-        },
-        "workflow": {
-          "id": "f9c42570-b34f-4905-a91f-2e677e1b9c0e",
-          "name": "Ceramic Coating - Price/Rep Sync"
-        },
-        "triggerData": {},
-        "contact": {
-          "attributionSource": {
-            "sessionSource": "Direct traffic",
-            "url": "https://api.leadconnectorhq.com/widget/booking/l6p0Wai2C60MLpMeBerd",
-            "utmSource": null,
-            "utmMedium": null,
-            "utmContent": null,
-            "utmTerm": null,
-            "utmKeyword": null,
-            "utmMatchtype": null,
-            "gclid": null,
-            "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
-            "ip": "71.187.229.63",
-            "gaClientId": null,
-            "gaSessionId": null,
-            "medium": "calendar",
-            "mediumId": "l6p0Wai2C60MLpMeBerd",
-            "adName": null,
-            "adGroupId": null,
-            "adId": null,
-            "gbraid": null,
-            "wbraid": null,
-            "fbEventId": "191d10eb-1b67-479c-90bf-771696c28773"
-          },
-          "lastAttributionSource": {
-            "sessionSource": "Direct traffic",
-            "url": "https://api.leadconnectorhq.com/widget/booking/l6p0Wai2C60MLpMeBerd",
-            "utmSource": null,
-            "utmMedium": null,
-            "utmContent": null,
-            "utmTerm": null,
-            "utmKeyword": null,
-            "utmMatchtype": null,
-            "referrer": null,
-            "gclid": null,
-            "userAgent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
-            "ip": "71.187.229.63",
-            "gaClientId": null,
-            "gaSessionId": null,
-            "medium": "calendar",
-            "mediumId": "l6p0Wai2C60MLpMeBerd",
-            "adName": null,
-            "adGroupId": null,
-            "adId": null,
-            "gbraid": null,
-            "wbraid": null
-          }
-        },
-        "attributionSource": {},
-        "customData": {
-          "basePrice": "0",
-          "salesRepName": "Roman Goldovsky",
-          "contactId": "uZA1pgUH8XLcGWbuCb6s"
-        }
-      }
-    },
-    {
-      "receivedAt": "2026-12-02T23:42:37.710Z",
-      "endpoint": "sync",
-      "matchedSaleId": "86101f643977039f",
-      "before": {
-        "basePrice": 199,
-        "salesRepName": "Dmitriy Gumenyuk"
-      },
-      "after": {
-        "basePrice": 199,
-        "salesRepName": "Dmitriy Gumenyuk"
-      },
-      "body": {
-        "Street address": "",
-        "How many years of professional window tint experience do you have?": "",
-        "When are you looking to book our $299 Window Tint Special? (SIDES + REAR)": "",
-        "When are you planning to get the work done?": "",
-        "What type of dent repair do you need?": "",
-        "Why do you want to work in the auto styling industry? (Window Tinting)": "",
-        "What's your previous experience with ceramic coating? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
-        "Year, Make, Model of the vehicle.": "2024 Subaru Impreza RS",
-        "Where is the damage located on your vehicle?": "",
-        "How many years of professional ceramic coating experience do you have?": "",
-        "What's your previous experience with tint? \"ONLY LOOKING FOR EXPERIENCED INSTALLERS\" NO TRAINING": "",
-        "contact_id": "NzGh8wsvvsNyeCUegWw5",
-        "first_name": "JuhBeezy",
-        "last_name": "Peralta",
-        "full_name": "JuhBeezy Peralta",
-        "email": "jman5971@gmail.com",
-        "phone": "+16092901620",
-        "tags": "tint,hp fresh,hp sbn auto styling nj",
-        "country": "US",
-        "date_created": "2026-12-02T22:33:44.076Z",
-        "contact_source": "Facebook",
-        "full_address": "",
-        "contact_type": "lead",
-        "opportunity_name": "JuhBeezy Peralta | ",
-        "status": "won",
-        "lead_value": 299,
-        "opportunity_source": "Facebook",
-        "source": "Facebook",
-        "pipleline_stage": "Booked W Deposit",
-        "pipeline_id": "MkTi1vHtyLoINfz0GzZh",
-        "id": "0NcKO6WKdYqKjXqVDHSD",
-        "pipeline_name": "Main Pipeline",
-        "location": {
-          "name": "SBN Auto Styling NJ",
-          "address": "432 Kelley Drive",
-          "city": "Berlin Township",
-          "state": "NJ",
-          "country": "US",
-          "postalCode": "08091",
-          "fullAddress": "432 Kelley Drive, Berlin Township NJ 08091",
-          "id": "aM3aPgbGfPiuofGw5tO4"
-        },
-        "workflow": {
-          "id": "f9c42570-b34f-4905-a91f-2e677e1b9c0e",
-          "name": "Ceramic Coating - Price/Rep Sync"
-        },
-        "triggerData": {},
-        "contact": {
-          "attributionSource": {
-            "sessionSource": "Paid Social",
-            "mediumId": "1132988729106051",
-            "medium": "facebook",
-            "formId": "1132988729106051",
-            "formName": "window tint 199 diddy ceramic",
-            "campaign": "window tint ABO",
-            "utm_campaign": "window tint ABO",
-            "campaignId": "120257561128010011",
-            "utmMedium": "rn for this black friday 199 roman",
-            "utmContent": "rn for this black friday 199 roman",
-            "adSetId": "120257787310350011",
-            "adId": "120257787310310011",
-            "utmSource": "facebook",
-            "source": "facebook",
-            "referrer": "",
-            "keyword": null,
-            "adSource": "facebook"
-          },
-          "lastAttributionSource": {
-            "sessionSource": "Paid Social",
-            "mediumId": "1132988729106051",
-            "medium": "facebook",
-            "formId": "1132988729106051",
-            "formName": "window tint 199 diddy ceramic",
-            "campaign": "window tint ABO",
-            "utm_campaign": "window tint ABO",
-            "campaignId": "120257561128010011",
-            "utmMedium": "rn for this black friday 199 roman",
-            "utmContent": "rn for this black friday 199 roman",
-            "adSetId": "120257787310350011",
-            "adId": "120257787310310011",
-            "utmSource": "facebook",
-            "source": "facebook",
-            "referrer": "",
-            "keyword": null,
-            "adSource": "facebook"
-          }
-        },
-        "attributionSource": {},
-        "customData": {
-          "basePrice": "299",
-          "salesRepName": "",
-          "contactId": "NzGh8wsvvsNyeCUegWw5"
-        }
-      }
     }
   ],
   "attendance": [
@@ -102778,6 +102851,2096 @@
   "ghlRepairCursor": null,
   "ghlRepairFixedCount": 0,
   "auditLog": [
+    {
+      "id": "c4915f4cec403a8f",
+      "timestamp": "2026-12-03T18:40:51.906Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "94becb699a482de1",
+      "timestamp": "2026-12-03T18:40:51.906Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "0057c2b54ddfd331",
+      "timestamp": "2026-12-03T18:40:51.906Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "6069188dc9e38a58",
+      "timestamp": "2026-12-03T18:40:51.906Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "a2ade466092ef19d",
+      "timestamp": "2026-12-03T18:40:51.906Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "3d91e68e57c2c197",
+      "timestamp": "2026-12-03T18:40:51.905Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "b22627797665938e",
+      "timestamp": "2026-12-03T18:40:51.895Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "60ae9d5904dbcc8f",
+      "timestamp": "2026-12-03T18:40:51.895Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "5c50a55a2943848e",
+      "timestamp": "2026-12-03T18:37:51.896Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "543bd15871573fec",
+      "timestamp": "2026-12-03T18:37:51.896Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "0d067659ac4b127a",
+      "timestamp": "2026-12-03T18:37:51.896Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "5292dc348e02faf1",
+      "timestamp": "2026-12-03T18:37:51.896Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "77858684847a425a",
+      "timestamp": "2026-12-03T18:37:51.895Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "61e57a5b26fe149e",
+      "timestamp": "2026-12-03T18:37:51.895Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "749170f6c3f86d04",
+      "timestamp": "2026-12-03T18:37:51.886Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "e204827f8138231f",
+      "timestamp": "2026-12-03T18:37:51.886Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "7489eaf9d3163397",
+      "timestamp": "2026-12-03T18:35:14.788Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "1fd9be1cf8487ab0",
+      "timestamp": "2026-12-03T18:35:14.788Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "0db9bc4c81a19bce",
+      "timestamp": "2026-12-03T18:35:14.788Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "2ddb1eff6c9a77cc",
+      "timestamp": "2026-12-03T18:35:14.788Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "83b7c8215c330d77",
+      "timestamp": "2026-12-03T18:35:14.788Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "06996e44155319a6",
+      "timestamp": "2026-12-03T18:35:14.788Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "44c07dad7647ba66",
+      "timestamp": "2026-12-03T18:35:14.750Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "a8527ef324c26ad7",
+      "timestamp": "2026-12-03T18:35:14.750Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "b1f40b329f91dff8",
+      "timestamp": "2026-12-03T18:34:51.911Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "1b14a73be27e593e",
+      "timestamp": "2026-12-03T18:34:51.911Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "a4a8d221d63983dc",
+      "timestamp": "2026-12-03T18:34:51.911Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "bb9b1bd93a63dabc",
+      "timestamp": "2026-12-03T18:34:51.911Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "5aaea3bd5993719c",
+      "timestamp": "2026-12-03T18:34:51.911Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "cc935934bf3fe374",
+      "timestamp": "2026-12-03T18:34:51.910Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "60c72dda0617aff8",
+      "timestamp": "2026-12-03T18:34:51.894Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "b58faa0bfc95dc4e",
+      "timestamp": "2026-12-03T18:34:51.893Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "0b6b7ea9d1a4fad9",
+      "timestamp": "2026-12-03T18:31:51.904Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "c225fbec44f484c2",
+      "timestamp": "2026-12-03T18:31:51.904Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "9e28f4c127cd3c30",
+      "timestamp": "2026-12-03T18:31:51.904Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "5ed10305ea068297",
+      "timestamp": "2026-12-03T18:31:51.904Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "2136c7392c73413f",
+      "timestamp": "2026-12-03T18:31:51.904Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "8215d7e77c73e884",
+      "timestamp": "2026-12-03T18:31:51.904Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "a4d90b4c3d79e3b9",
+      "timestamp": "2026-12-03T18:31:51.890Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "393665cdca6ea008",
+      "timestamp": "2026-12-03T18:31:51.890Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "575e8fa39fd29bc4",
+      "timestamp": "2026-12-03T18:28:51.908Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "02feab6048d81d6c",
+      "timestamp": "2026-12-03T18:28:51.908Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "0f07b95ef6fe8bf8",
+      "timestamp": "2026-12-03T18:28:51.908Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "2dfe4caa870b4122",
+      "timestamp": "2026-12-03T18:28:51.908Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "2ceeb68fee76c6f8",
+      "timestamp": "2026-12-03T18:28:51.908Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "249c3f28525d3317",
+      "timestamp": "2026-12-03T18:28:51.908Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "6a0c6349fe7b50df",
+      "timestamp": "2026-12-03T18:28:51.896Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "6988a17c158903b4",
+      "timestamp": "2026-12-03T18:28:51.896Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "55dd090ee49678a2",
+      "timestamp": "2026-12-03T18:25:51.909Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "b8e792b5e5208718",
+      "timestamp": "2026-12-03T18:25:51.909Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "f6a8f1de21cb9ea0",
+      "timestamp": "2026-12-03T18:25:51.909Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "f8c948df6da30f82",
+      "timestamp": "2026-12-03T18:25:51.909Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "23c934785f7c04a6",
+      "timestamp": "2026-12-03T18:25:51.909Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "ecede72ba72d7afe",
+      "timestamp": "2026-12-03T18:25:51.909Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "8edea5361d33d7c3",
+      "timestamp": "2026-12-03T18:25:51.899Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "f6e69df0e2af7ed0",
+      "timestamp": "2026-12-03T18:25:51.899Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "4b9344a96345625e",
+      "timestamp": "2026-12-03T18:25:14.748Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "0bf2ce432e1a8b6d",
+      "timestamp": "2026-12-03T18:25:14.748Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "dca86e3b5deded25",
+      "timestamp": "2026-12-03T18:25:14.748Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "da72700b6e7cf2fd",
+      "timestamp": "2026-12-03T18:25:14.748Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "ce299d5c217a9293",
+      "timestamp": "2026-12-03T18:25:14.748Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "0418e99e109327cf",
+      "timestamp": "2026-12-03T18:25:14.748Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "d089c38723d6bd08",
+      "timestamp": "2026-12-03T18:25:14.710Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "a4cc80413a687a2d",
+      "timestamp": "2026-12-03T18:25:14.710Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "f199a1c5de1ba2ea",
+      "timestamp": "2026-12-03T18:22:51.902Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "a52638662607ac81",
+      "timestamp": "2026-12-03T18:22:51.902Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "f6b983f549189082",
+      "timestamp": "2026-12-03T18:22:51.902Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "35646dc445c48ca4",
+      "timestamp": "2026-12-03T18:22:51.902Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "cdf6f9fb863e0743",
+      "timestamp": "2026-12-03T18:22:51.902Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "50653d54d673a91c",
+      "timestamp": "2026-12-03T18:22:51.902Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "a8a1031c27820c12",
+      "timestamp": "2026-12-03T18:22:51.887Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "df82362c8b80b663",
+      "timestamp": "2026-12-03T18:22:51.887Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "11d1b31b97979b1e",
+      "timestamp": "2026-12-03T18:19:51.906Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "dff6f299c34b0287",
+      "timestamp": "2026-12-03T18:19:51.906Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "7dfb46b23fcf82c3",
+      "timestamp": "2026-12-03T18:19:51.906Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "dd5ae2ced93b3bc2",
+      "timestamp": "2026-12-03T18:19:51.906Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "565b8bdc86c33f88",
+      "timestamp": "2026-12-03T18:19:51.905Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "ed9213f5a756e65f",
+      "timestamp": "2026-12-03T18:19:51.905Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "2f1624e76c052766",
+      "timestamp": "2026-12-03T18:19:51.892Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "03df72df5e6042ce",
+      "timestamp": "2026-12-03T18:19:51.892Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "eeb0c8b4364a2901",
+      "timestamp": "2026-12-03T18:16:51.895Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "d02a9b7661c1c68d",
+      "timestamp": "2026-12-03T18:16:51.895Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "12bf24074ff15820",
+      "timestamp": "2026-12-03T18:16:51.895Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "69e7d4867fdd4ee7",
+      "timestamp": "2026-12-03T18:16:51.895Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "55a31bff036c7703",
+      "timestamp": "2026-12-03T18:16:51.895Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "2525d75d3bfb9635",
+      "timestamp": "2026-12-03T18:16:51.895Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "0f795a999d39f01e",
+      "timestamp": "2026-12-03T18:16:51.885Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "0e7b0a9034eebeba",
+      "timestamp": "2026-12-03T18:16:51.884Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "a1039b63b557ce57",
+      "timestamp": "2026-12-03T18:15:13.031Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "4bf4082d4f4fd290",
+      "timestamp": "2026-12-03T18:15:13.031Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "71f8a89515713f55",
+      "timestamp": "2026-12-03T18:15:13.031Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "45ca1ec745fadccb",
+      "timestamp": "2026-12-03T18:15:13.030Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "7edfdc5d8c65012d",
+      "timestamp": "2026-12-03T18:15:13.030Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "0d278ebd03790a36",
+      "timestamp": "2026-12-03T18:15:13.030Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "a5f6e127eeb6b8de",
+      "timestamp": "2026-12-03T18:15:12.984Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "dcef2b0eac84cfca",
+      "timestamp": "2026-12-03T18:15:12.984Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "38504e07bae7c6d9",
+      "timestamp": "2026-12-03T18:13:51.915Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "c578793dcaf550fc",
+      "timestamp": "2026-12-03T18:13:51.915Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "6c62a3619325b377",
+      "timestamp": "2026-12-03T18:13:51.914Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "5e8be13b39f4c56a",
+      "timestamp": "2026-12-03T18:13:51.914Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "4094bc8ea227019c",
+      "timestamp": "2026-12-03T18:13:51.914Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "6afa2dd9c6fe1c19",
+      "timestamp": "2026-12-03T18:13:51.913Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "d09d8fbaed33d77e",
+      "timestamp": "2026-12-03T18:13:51.892Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "d97f787870288f8b",
+      "timestamp": "2026-12-03T18:13:51.892Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "a1b1a12c9e0a23ad",
+      "timestamp": "2026-12-03T18:10:51.867Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "31bdfa5569a067de",
+      "timestamp": "2026-12-03T18:10:51.867Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "c605b2dcdd2d8e3c",
+      "timestamp": "2026-12-03T18:10:51.867Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "6c025d30354e9c4b",
+      "timestamp": "2026-12-03T18:10:51.866Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "a8ac0c1024eea8b6",
+      "timestamp": "2026-12-03T18:10:51.866Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "3b28d2a6127758ca",
+      "timestamp": "2026-12-03T18:10:51.866Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "e791ab9661612afa",
+      "timestamp": "2026-12-03T18:10:51.855Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "15caa83e2d99dc23",
+      "timestamp": "2026-12-03T18:10:51.854Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "e34457fca53b6bb3",
+      "timestamp": "2026-12-03T18:07:51.875Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "aa1544890125d9f3",
+      "timestamp": "2026-12-03T18:07:51.875Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "242d3998ded8516f",
+      "timestamp": "2026-12-03T18:07:51.875Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "52989de079624149",
+      "timestamp": "2026-12-03T18:07:51.875Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "dc9ecfa53c6c80b9",
+      "timestamp": "2026-12-03T18:07:51.875Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "584950cb692ad827",
+      "timestamp": "2026-12-03T18:07:51.875Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "847571c80f02903f",
+      "timestamp": "2026-12-03T18:07:51.864Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "7a4ffd00290ec6b0",
+      "timestamp": "2026-12-03T18:07:51.864Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "252c6e09f08b6b16",
+      "timestamp": "2026-12-03T18:05:23.486Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "356d78232f2d2165",
+      "timestamp": "2026-12-03T18:05:23.486Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "33f10df3fcaaf7f9",
+      "timestamp": "2026-12-03T18:05:23.486Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "c231f5c6e9980eab",
+      "timestamp": "2026-12-03T18:05:23.486Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "5e3e5c70f4b385e6",
+      "timestamp": "2026-12-03T18:05:23.485Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "4820eabcce41f436",
+      "timestamp": "2026-12-03T18:05:23.485Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "b6fdb3f4592c9563",
+      "timestamp": "2026-12-03T18:05:23.441Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "62d04b820057e1ff",
+      "timestamp": "2026-12-03T18:05:23.441Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "c82bf81c2e29a4ee",
+      "timestamp": "2026-12-03T18:05:23.392Z",
+      "actor": "Auto-sync (GHL)",
+      "saleId": "22a2dd3bd05e852a",
+      "car": "DG 2008 Honda Civic AllAroundTINT&RemovalBackwindshield 400-60depo",
+      "field": "Car/Title",
+      "oldValue": "DG 2008 Honda Civic AllAroundTINT&RemovalBackwindshield 400-60depo ",
+      "newValue": "DG 2008 Honda Civic AllAroundTINT&RemovalBackwindshield 400-60depo"
+    },
+    {
+      "id": "21034249858a02d4",
+      "timestamp": "2026-12-03T18:04:51.878Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "acc7234cd75a8f34",
+      "timestamp": "2026-12-03T18:04:51.878Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "3899940ee1218ab5",
+      "timestamp": "2026-12-03T18:04:51.878Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "e62ea0ceaeca3ca5",
+      "timestamp": "2026-12-03T18:04:51.878Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "1dab1282b2f9cd1c",
+      "timestamp": "2026-12-03T18:04:51.878Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "fa670d6d08250614",
+      "timestamp": "2026-12-03T18:04:51.877Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "46a949519292bb3d",
+      "timestamp": "2026-12-03T18:04:51.862Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "36ebc82d92039162",
+      "timestamp": "2026-12-03T18:04:51.862Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "19dc521cff530ccd",
+      "timestamp": "2026-12-03T18:01:51.870Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "4d159e596dce0993",
+      "timestamp": "2026-12-03T18:01:51.870Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "b02df4c254cf4584",
+      "timestamp": "2026-12-03T18:01:51.870Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "bacb140a6c1d354c",
+      "timestamp": "2026-12-03T18:01:51.869Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "cdf09b264f58d970",
+      "timestamp": "2026-12-03T18:01:51.869Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "1d0c7732de5f081a",
+      "timestamp": "2026-12-03T18:01:51.869Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "b93fda23fb3b34be",
+      "timestamp": "2026-12-03T18:01:51.857Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "63504cbffac2546f",
+      "timestamp": "2026-12-03T18:01:51.857Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "a4bcbcfe879f2bb2",
+      "timestamp": "2026-12-03T17:58:51.860Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "6e25114dd8c2b619",
+      "timestamp": "2026-12-03T17:58:51.860Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "5f40b73eab370d8f",
+      "timestamp": "2026-12-03T17:58:51.860Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "f7c6b3efef25aa5f",
+      "timestamp": "2026-12-03T17:58:51.860Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "60ce67c35e85a538",
+      "timestamp": "2026-12-03T17:58:51.860Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "90d4519ca8e2f0d4",
+      "timestamp": "2026-12-03T17:58:51.860Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "c2bb3f1507c00276",
+      "timestamp": "2026-12-03T17:58:51.850Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "4ba56032e1b053e3",
+      "timestamp": "2026-12-03T17:58:51.850Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "10a10aaa0aae0030",
+      "timestamp": "2026-12-03T17:55:51.875Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "e686e50d67d46217",
+      "timestamp": "2026-12-03T17:55:51.875Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "b447f8f66898a0fa",
+      "timestamp": "2026-12-03T17:55:51.875Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "832811c025a15d3a",
+      "timestamp": "2026-12-03T17:55:51.875Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "d883640bf74b2300",
+      "timestamp": "2026-12-03T17:55:51.875Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "cbe041c3cb59b775",
+      "timestamp": "2026-12-03T17:55:51.875Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "9ef55bd81ae96c9e",
+      "timestamp": "2026-12-03T17:55:51.859Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "70d22298bd5dfe11",
+      "timestamp": "2026-12-03T17:55:51.859Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "9de1ea5f0633173f",
+      "timestamp": "2026-12-03T17:55:17.447Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "fe6921469f32e89f",
+      "timestamp": "2026-12-03T17:55:17.447Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "d7bbd8921b2a8020",
+      "timestamp": "2026-12-03T17:55:17.447Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "1518247396917b75",
+      "timestamp": "2026-12-03T17:55:17.447Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "5a050192a6242849",
+      "timestamp": "2026-12-03T17:55:17.447Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "76f12ef240174e82",
+      "timestamp": "2026-12-03T17:55:17.446Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "2faaa8ebbc6bf787",
+      "timestamp": "2026-12-03T17:55:17.406Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "14f11b76fdf47e6d",
+      "timestamp": "2026-12-03T17:55:17.406Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "75f7ba60d552a796",
+      "timestamp": "2026-12-03T17:52:51.870Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "b5eb7cd5db656967",
+      "timestamp": "2026-12-03T17:52:51.870Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "2c2166d4d234989e",
+      "timestamp": "2026-12-03T17:52:51.870Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "fd6ab463ce2ca03f",
+      "timestamp": "2026-12-03T17:52:51.870Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "33718affee309c17",
+      "timestamp": "2026-12-03T17:52:51.870Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "2bc7d36d21fe6c9d",
+      "timestamp": "2026-12-03T17:52:51.869Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "7fc1a754fe47757a",
+      "timestamp": "2026-12-03T17:52:51.861Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "9b5d9715d6293a2e",
+      "timestamp": "2026-12-03T17:52:51.861Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "37a9e1ced767e194",
+      "timestamp": "2026-12-03T17:49:51.863Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "58aea0d847c1a0f3",
+      "timestamp": "2026-12-03T17:49:51.863Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "a753f408eacf040d",
+      "timestamp": "2026-12-03T17:49:51.863Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "29d36908fb6a4858",
+      "timestamp": "2026-12-03T17:49:51.863Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "13f628bee3af251e",
+      "timestamp": "2026-12-03T17:49:51.863Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "a265b839258305fd",
+      "timestamp": "2026-12-03T17:49:51.863Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "65e99d6a5cea0aba",
+      "timestamp": "2026-12-03T17:49:51.851Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "1a3fd1bf9d32f414",
+      "timestamp": "2026-12-03T17:49:51.851Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "2569c879bc1f1102",
+      "timestamp": "2026-12-03T17:46:51.860Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "9d729dfa9bebb6f4",
+      "timestamp": "2026-12-03T17:46:51.860Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "4b7f9d3da41c4425",
+      "timestamp": "2026-12-03T17:46:51.860Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "0a8b1b4a69a411a4",
+      "timestamp": "2026-12-03T17:46:51.860Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "27c5e835891ba341",
+      "timestamp": "2026-12-03T17:46:51.860Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "e09e1c9ca379ae59",
+      "timestamp": "2026-12-03T17:46:51.860Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "70609dea119c3a2d",
+      "timestamp": "2026-12-03T17:46:51.851Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "c4238b412f3b9408",
+      "timestamp": "2026-12-03T17:46:51.851Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "033fc5f97e50ecb0",
+      "timestamp": "2026-12-03T17:45:47.488Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "1d4c05e77953534c",
+      "timestamp": "2026-12-03T17:45:47.488Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "ac059f457ac2958a",
+      "timestamp": "2026-12-03T17:45:47.488Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "ee48fe248cad83c8",
+      "timestamp": "2026-12-03T17:45:47.488Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "685a922063714c76",
+      "timestamp": "2026-12-03T17:45:47.488Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "cf1e8a5c14d83563",
+      "timestamp": "2026-12-03T17:45:47.488Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "e86196b6bdebcbdc",
+      "timestamp": "2026-12-03T17:45:47.451Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "86074d938add38a6",
+      "timestamp": "2026-12-03T17:45:47.451Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "f0c49a8c87fd68c6",
+      "timestamp": "2026-12-03T17:44:16.868Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "7f06f838a1022089",
+      "timestamp": "2026-12-03T17:44:16.868Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "536d3795fef31a7a",
+      "timestamp": "2026-12-03T17:44:16.868Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "3d0bbf0222010a99",
+      "timestamp": "2026-12-03T17:44:16.868Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "b7428c434bc212fc",
+      "timestamp": "2026-12-03T17:44:16.867Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "f1a7849d26fd391b",
+      "timestamp": "2026-12-03T17:44:16.867Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "6925767139fadb96",
+      "timestamp": "2026-12-03T17:44:16.856Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "cb5f5f1e3572a68c",
+      "timestamp": "2026-12-03T17:44:16.856Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
     {
       "id": "253299100a6163d3",
       "timestamp": "2026-12-03T17:44:00.146Z",
@@ -180687,2096 +182850,6 @@
       "field": "Base price",
       "oldValue": 750,
       "newValue": 0
-    },
-    {
-      "id": "8317c07bdfd480a4",
-      "timestamp": "2026-11-30T04:52:44.040Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "7e790eb56f3bb3f6",
-      "timestamp": "2026-11-30T04:48:37.349Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "e3d2dca1cac5b2d4",
-      "timestamp": "2026-11-30T04:48:37.349Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "0f3051ad436b3bcd",
-      "timestamp": "2026-11-30T04:45:37.350Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "0811ac92e60cad97",
-      "timestamp": "2026-11-30T04:45:37.350Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "29a9a0130f16af23",
-      "timestamp": "2026-11-30T04:42:40.866Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "becf937a182ebc4a",
-      "timestamp": "2026-11-30T04:42:40.866Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "57521bbe4b6818c1",
-      "timestamp": "2026-11-30T04:39:37.328Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "e1a5b126b815a3d9",
-      "timestamp": "2026-11-30T04:39:37.328Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "1fbc2f7801bad21e",
-      "timestamp": "2026-11-30T04:36:37.327Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "0d757e8b6d7bbd02",
-      "timestamp": "2026-11-30T04:36:37.327Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "989dd5c26a5c356e",
-      "timestamp": "2026-11-30T04:33:37.347Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "6b92fb08d9a24df3",
-      "timestamp": "2026-11-30T04:33:37.347Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "5c2d598d47e79e64",
-      "timestamp": "2026-11-30T04:32:43.458Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "2ee130c753f94756",
-      "timestamp": "2026-11-30T04:32:43.457Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "79b683113efe9d52",
-      "timestamp": "2026-11-30T04:30:37.337Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "93dbc86e85843c64",
-      "timestamp": "2026-11-30T04:30:37.337Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "ebdd0acc12e8f104",
-      "timestamp": "2026-11-30T04:27:37.346Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "e1925f5c9fab73a9",
-      "timestamp": "2026-11-30T04:27:37.346Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "c8362c19f5068000",
-      "timestamp": "2026-11-30T04:24:37.313Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "06fbe5982b8b77a8",
-      "timestamp": "2026-11-30T04:24:37.312Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "53774abbeacb2297",
-      "timestamp": "2026-11-30T04:22:42.348Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "2dd1a98c6018c8a8",
-      "timestamp": "2026-11-30T04:22:42.348Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "a70d948f0dcfc72d",
-      "timestamp": "2026-11-30T04:18:37.323Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "6f393d408067a95b",
-      "timestamp": "2026-11-30T04:18:37.323Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "509393f0b4c916f2",
-      "timestamp": "2026-11-30T04:15:37.323Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "2de5414076137493",
-      "timestamp": "2026-11-30T04:15:37.323Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "b1132f010494d217",
-      "timestamp": "2026-11-30T04:12:43.304Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "24d96ef486ec4369",
-      "timestamp": "2026-11-30T04:12:43.304Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "d19e5e12b1f12a50",
-      "timestamp": "2026-11-30T04:09:37.325Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "95b1a7fe160b594c",
-      "timestamp": "2026-11-30T04:09:37.325Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "ecd5050b2f759e69",
-      "timestamp": "2026-11-30T04:06:37.304Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "a61e621248843236",
-      "timestamp": "2026-11-30T04:06:37.304Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "4cce34061ef8386c",
-      "timestamp": "2026-11-30T04:03:37.307Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "c26c631ce35e0df5",
-      "timestamp": "2026-11-30T04:03:37.307Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "bed8d042b11bafb2",
-      "timestamp": "2026-11-30T04:02:42.380Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "e3d0f95850bc96f7",
-      "timestamp": "2026-11-30T04:02:42.379Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "7a2a5e4d17f2e75d",
-      "timestamp": "2026-11-30T04:00:37.311Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "aa84a48d29ac396b",
-      "timestamp": "2026-11-30T04:00:37.311Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "369c6eac2d13ebcc",
-      "timestamp": "2026-11-30T03:57:37.312Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "16375f1997f70b43",
-      "timestamp": "2026-11-30T03:57:37.312Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "0aa20579e450362f",
-      "timestamp": "2026-11-30T03:54:37.293Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "2c018cfa2cad9639",
-      "timestamp": "2026-11-30T03:54:37.293Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "b622860b2a095a6a",
-      "timestamp": "2026-11-30T03:52:41.322Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "6ddc110d8cc6718d",
-      "timestamp": "2026-11-30T03:52:41.322Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "9414d7fe198453c8",
-      "timestamp": "2026-11-30T03:48:37.295Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "6c0684bff6d00794",
-      "timestamp": "2026-11-30T03:48:37.295Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "9abad24ea242d429",
-      "timestamp": "2026-11-30T03:45:37.287Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "d25c2eb12f4952f2",
-      "timestamp": "2026-11-30T03:45:37.287Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "98bd97353225c90b",
-      "timestamp": "2026-11-30T03:42:40.940Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "bcc55a728bb43c63",
-      "timestamp": "2026-11-30T03:42:40.940Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "7c7d62e63444da1d",
-      "timestamp": "2026-11-30T03:39:37.287Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "fcb6fa9092d7a9b4",
-      "timestamp": "2026-11-30T03:39:37.287Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "9a1259f591f89c18",
-      "timestamp": "2026-11-30T03:36:37.274Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "2127ca357c4797b2",
-      "timestamp": "2026-11-30T03:36:37.274Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "a82c1fc5ba6c9747",
-      "timestamp": "2026-11-30T03:33:37.297Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "52397bf4838a35ea",
-      "timestamp": "2026-11-30T03:33:37.297Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "f4bc5d07dc24afb1",
-      "timestamp": "2026-11-30T03:32:43.468Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "fe48295e33b4d4a9",
-      "timestamp": "2026-11-30T03:32:43.468Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "ede8cfe93b602a1f",
-      "timestamp": "2026-11-30T03:30:37.296Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "d4f9aaf8b284cb09",
-      "timestamp": "2026-11-30T03:30:37.296Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "d16c2860c807d5bc",
-      "timestamp": "2026-11-30T03:27:37.283Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "a119bbd0b3133064",
-      "timestamp": "2026-11-30T03:27:37.283Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "f0f1b40ada921038",
-      "timestamp": "2026-11-30T03:24:37.277Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "5514816e3b8ba7f4",
-      "timestamp": "2026-11-30T03:24:37.276Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "1b4a68e6e592aaae",
-      "timestamp": "2026-11-30T03:22:43.215Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "22fb7c25eef31a84",
-      "timestamp": "2026-11-30T03:22:43.215Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "e0480367a62410cc",
-      "timestamp": "2026-11-30T03:18:37.276Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "73777564e5ec6d8d",
-      "timestamp": "2026-11-30T03:18:37.276Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "440c7a140aeb1b55",
-      "timestamp": "2026-11-30T03:15:37.280Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "5ab6008b8c36f517",
-      "timestamp": "2026-11-30T03:15:37.280Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "d376639159a9cd90",
-      "timestamp": "2026-11-30T03:12:41.335Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "af27f942106d6b3a",
-      "timestamp": "2026-11-30T03:12:41.335Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "9dbd067b8c1f8f99",
-      "timestamp": "2026-11-30T03:09:37.257Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "92f94915bb497b68",
-      "timestamp": "2026-11-30T03:09:37.257Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "71d3878fab7de854",
-      "timestamp": "2026-11-30T03:06:37.256Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "cf649306ff38a690",
-      "timestamp": "2026-11-30T03:06:37.256Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "df744bcd4d6de517",
-      "timestamp": "2026-11-30T03:03:37.265Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "3d1da84c84d09384",
-      "timestamp": "2026-11-30T03:03:37.265Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "4f820c4d349972e9",
-      "timestamp": "2026-11-30T03:02:48.002Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "c81620ee175eba10",
-      "timestamp": "2026-11-30T03:02:48.002Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "773ed43221bd4233",
-      "timestamp": "2026-11-30T03:00:37.271Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "29747d459483026a",
-      "timestamp": "2026-11-30T03:00:37.271Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "800598a1795fafd1",
-      "timestamp": "2026-11-30T02:57:37.263Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "a016ab56e2388b94",
-      "timestamp": "2026-11-30T02:57:37.263Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "48be963f2778c0a6",
-      "timestamp": "2026-11-30T02:54:37.243Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "591d8be01c208ba6",
-      "timestamp": "2026-11-30T02:54:37.242Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "d30159f87e94779a",
-      "timestamp": "2026-11-30T02:52:42.648Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "3ac1e771345a6886",
-      "timestamp": "2026-11-30T02:52:42.647Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "7deb0b969a3d7504",
-      "timestamp": "2026-11-30T02:48:37.253Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "dc3c29c70bf1132e",
-      "timestamp": "2026-11-30T02:48:37.253Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "1b4a131697016e18",
-      "timestamp": "2026-11-30T02:45:37.240Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "d8bf198c441f2871",
-      "timestamp": "2026-11-30T02:45:37.240Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "e2108e3c4885e483",
-      "timestamp": "2026-11-30T02:42:41.093Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "c0ab19f0e78490fc",
-      "timestamp": "2026-11-30T02:42:41.093Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "45aefdbd7ca52649",
-      "timestamp": "2026-11-30T02:39:37.244Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "2656d2fe4a80eeae",
-      "timestamp": "2026-11-30T02:39:37.244Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "b31669cbeea1921b",
-      "timestamp": "2026-11-30T02:36:37.226Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "2159e9ef7addb356",
-      "timestamp": "2026-11-30T02:36:37.225Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "6dee1bb726f08edb",
-      "timestamp": "2026-11-30T02:33:37.242Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "10b41efa56482bae",
-      "timestamp": "2026-11-30T02:33:37.242Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "cccd239dc551dffa",
-      "timestamp": "2026-11-30T02:32:42.999Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "13df52bc43ca4a44",
-      "timestamp": "2026-11-30T02:32:42.999Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "12602a8f4929dac0",
-      "timestamp": "2026-11-30T02:30:37.229Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "96c96c872f59aa11",
-      "timestamp": "2026-11-30T02:30:37.228Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "424e5686f5eb651f",
-      "timestamp": "2026-11-30T02:27:37.220Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "84cc532fa94aac1b",
-      "timestamp": "2026-11-30T02:27:37.220Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "28fb72b077689820",
-      "timestamp": "2026-11-30T02:24:37.208Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "d9b6e0221c2d15b6",
-      "timestamp": "2026-11-30T02:24:37.208Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "e656de629f1c60fe",
-      "timestamp": "2026-11-30T02:22:42.448Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "bde86fec5b066bdc",
-      "timestamp": "2026-11-30T02:22:42.448Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "22b9ab2baa2a8371",
-      "timestamp": "2026-11-30T02:18:37.216Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "a1f1dc2fd13b4865",
-      "timestamp": "2026-11-30T02:18:37.214Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "bd75c1876840ee40",
-      "timestamp": "2026-11-30T02:15:37.216Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "49f209a7f02bbb32",
-      "timestamp": "2026-11-30T02:15:37.216Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "632498595162b271",
-      "timestamp": "2026-11-30T02:12:42.816Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "5c166fd949c860f4",
-      "timestamp": "2026-11-30T02:12:42.816Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "6ba18b21b8f4cd25",
-      "timestamp": "2026-11-30T02:09:37.205Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "693b07394c2a2076",
-      "timestamp": "2026-11-30T02:09:37.205Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "241a215e3cc4301f",
-      "timestamp": "2026-11-30T02:06:37.186Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "2ef9c7085cc2789d",
-      "timestamp": "2026-11-30T02:06:37.186Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "810f0757cba99f0d",
-      "timestamp": "2026-11-30T02:03:37.203Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "64379e805e6be50b",
-      "timestamp": "2026-11-30T02:03:37.203Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "576b2ad3b1e03499",
-      "timestamp": "2026-11-30T02:02:45.847Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "94653bfa6f9c8407",
-      "timestamp": "2026-11-30T02:02:45.847Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "34b3895d305f93f8",
-      "timestamp": "2026-11-30T02:00:37.198Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "be53fd6c62d930a7",
-      "timestamp": "2026-11-30T02:00:37.198Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "edfa9e4aff3b6546",
-      "timestamp": "2026-11-30T01:57:37.203Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "6bb6274742ab611d",
-      "timestamp": "2026-11-30T01:57:37.202Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "608a508ab33bf735",
-      "timestamp": "2026-11-30T01:54:37.180Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "37c06a6fc89c7431",
-      "timestamp": "2026-11-30T01:54:37.180Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "31bb4d34d45e87a9",
-      "timestamp": "2026-11-30T01:52:41.872Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "597bd288f5ca68c9",
-      "timestamp": "2026-11-30T01:52:41.872Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "30ab6c1036871cf8",
-      "timestamp": "2026-11-30T01:48:37.191Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "be80f26ebbb2f29c",
-      "timestamp": "2026-11-30T01:48:37.191Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "1eca9f24640ee623",
-      "timestamp": "2026-11-30T01:45:37.172Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "27d24d84957a4181",
-      "timestamp": "2026-11-30T01:45:37.172Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "0140307cbe853f8d",
-      "timestamp": "2026-11-30T01:42:42.007Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "eb6d91c73e94399e",
-      "timestamp": "2026-11-30T01:42:42.007Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "8f2793e65a81ff15",
-      "timestamp": "2026-11-30T01:39:37.175Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "a7b86623786f3515",
-      "timestamp": "2026-11-30T01:39:37.174Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "f63a57b55359560b",
-      "timestamp": "2026-11-30T01:36:37.152Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "5e4f7984ee364174",
-      "timestamp": "2026-11-30T01:36:37.152Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "c89fa4a72d28c550",
-      "timestamp": "2026-11-30T01:33:37.147Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "15cfa3eca47dc669",
-      "timestamp": "2026-11-30T01:33:37.147Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "08a7e3a95b11e533",
-      "timestamp": "2026-11-30T01:32:43.616Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "8fadbb06537920db",
-      "timestamp": "2026-11-30T01:32:43.616Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "c2ca9805da15c2bd",
-      "timestamp": "2026-11-30T01:30:37.127Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "aaf6a1757dbd015b",
-      "timestamp": "2026-11-30T01:30:37.127Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "0f0c9263b581c2e6",
-      "timestamp": "2026-11-30T01:27:37.123Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "9d9607621ec765a6",
-      "timestamp": "2026-11-30T01:27:37.122Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "1285f5889044fa5c",
-      "timestamp": "2026-11-30T01:24:37.123Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "0d8235d84862748f",
-      "timestamp": "2026-11-30T01:24:37.123Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "ef67b5b807514e73",
-      "timestamp": "2026-11-30T01:22:41.158Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "f73ea51f178d1f66",
-      "timestamp": "2026-11-30T01:22:41.158Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "b9fba700b4863cdf",
-      "timestamp": "2026-11-30T01:18:37.109Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "56944793c8977f37",
-      "timestamp": "2026-11-30T01:18:37.109Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "bc39b6bd88c7017e",
-      "timestamp": "2026-11-30T01:15:37.092Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "7e72e9bc2d947cd7",
-      "timestamp": "2026-11-30T01:15:37.091Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "b03480ae3b4f9a73",
-      "timestamp": "2026-11-30T01:12:41.730Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "610204543c6ea1ad",
-      "timestamp": "2026-11-30T01:12:41.730Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "777142cd1ca8d1d6",
-      "timestamp": "2026-11-30T01:09:37.109Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "67457ddcd388fdc2",
-      "timestamp": "2026-11-30T01:09:37.109Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "273ba9059f7816e2",
-      "timestamp": "2026-11-30T01:06:37.074Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "75601c5d1c05dc08",
-      "timestamp": "2026-11-30T01:06:37.073Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "863323edc1e2b00e",
-      "timestamp": "2026-11-30T01:03:37.093Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "e0e6e99117a8026c",
-      "timestamp": "2026-11-30T01:03:37.093Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "07c16eefff84f5f1",
-      "timestamp": "2026-11-30T01:02:44.452Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "e827a91480819547",
-      "timestamp": "2026-11-30T01:02:44.452Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "a4dcfcae58b32e53",
-      "timestamp": "2026-11-30T01:00:37.071Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "aeb41bd0c3aee133",
-      "timestamp": "2026-11-30T01:00:37.071Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "0b4679220c331e59",
-      "timestamp": "2026-11-30T00:57:37.082Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "0fbd5dbfd09ef712",
-      "timestamp": "2026-11-30T00:57:37.082Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "416d4637858a0c11",
-      "timestamp": "2026-11-30T00:54:37.053Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "c9558a791667fe87",
-      "timestamp": "2026-11-30T00:54:37.053Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "33a99f14d957d73a",
-      "timestamp": "2026-11-30T00:52:42.917Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "d0193f3e315df27f",
-      "timestamp": "2026-11-30T00:52:42.917Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "40ee9543b6dcf1ed",
-      "timestamp": "2026-11-30T00:48:37.068Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "384ec86c21cc3be4",
-      "timestamp": "2026-11-30T00:48:37.068Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "895f9de970a3c767",
-      "timestamp": "2026-11-30T00:45:37.074Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "9552f54951f1f9a4",
-      "timestamp": "2026-11-30T00:45:37.074Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "451f4928d8922747",
-      "timestamp": "2026-11-30T00:42:42.335Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "8d6ab276581ba705",
-      "timestamp": "2026-11-30T00:42:42.335Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "7a89c557d8cfed0c",
-      "timestamp": "2026-11-30T00:39:37.080Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "12c3e67659a048cb",
-      "timestamp": "2026-11-30T00:39:37.080Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "b5421018cc0660f0",
-      "timestamp": "2026-11-30T00:36:37.033Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "a6ad2c2a2889599e",
-      "timestamp": "2026-11-30T00:36:37.033Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "383da99a0d4ac05a",
-      "timestamp": "2026-11-30T00:33:37.064Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "2ec4cc29e8447a1c",
-      "timestamp": "2026-11-30T00:33:37.064Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "3f18517ca6dcd36a",
-      "timestamp": "2026-11-30T00:32:42.126Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "47e67f085ffae367",
-      "timestamp": "2026-11-30T00:32:42.126Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "5e95b36899410276",
-      "timestamp": "2026-11-30T00:30:37.041Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "1d80ae96d1cac701",
-      "timestamp": "2026-11-30T00:30:37.041Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "205c380c92710767",
-      "timestamp": "2026-11-30T00:27:37.043Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "f994a7ea9b10bfd0",
-      "timestamp": "2026-11-30T00:27:37.043Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "5e3fc16cd0b2b587",
-      "timestamp": "2026-11-30T00:24:37.014Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "8aa79e9850f25baf",
-      "timestamp": "2026-11-30T00:24:37.014Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "4d304e6ef319dfe5",
-      "timestamp": "2026-11-30T00:22:41.218Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "5216787529cc6f33",
-      "timestamp": "2026-11-30T00:22:41.218Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "f2bbbd15bd3c81c2",
-      "timestamp": "2026-11-30T00:18:37.028Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "6e516e1f1871d69d",
-      "timestamp": "2026-11-30T00:18:37.028Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "afe54e085611fcab",
-      "timestamp": "2026-11-30T00:15:37.029Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "242a866c3be34680",
-      "timestamp": "2026-11-30T00:15:37.029Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "8502666a44896c47",
-      "timestamp": "2026-11-30T00:12:43.844Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "66365cdf1ac65aa7",
-      "timestamp": "2026-11-30T00:12:43.844Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "0cccca10d1778bbc",
-      "timestamp": "2026-11-30T00:09:37.011Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "73530427fb656677",
-      "timestamp": "2026-11-30T00:09:37.011Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "a269b847410bb534",
-      "timestamp": "2026-11-30T00:06:36.999Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "20b138ad6218be0d",
-      "timestamp": "2026-11-30T00:06:36.999Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
     }
   ],
   "cashEntries": [
@@ -190575,6 +190648,22 @@
   },
   "textLog": [
     {
+      "id": "c8f49f131c77cfa5",
+      "at": "2026-12-03T17:48:17.731Z",
+      "attempts": 1,
+      "kind": "no_show",
+      "saleId": "2829fce21bbc8351",
+      "customerName": "Yassira Valdivia",
+      "car": "2012 Kia Optima S+RTINT",
+      "toName": "Dmitriy Gumenyuk",
+      "toPhone": "+12675304006",
+      "message": "SBN West Berlin, NJ: MISSED - Yassira Valdivia, 2012 Kia Optima S+RTINT, was due 11:00 AM today. Call (609) 816-9556.",
+      "status": "sent",
+      "nextAt": 1796320117731,
+      "sentAt": "2026-12-03T17:48:38.398Z",
+      "reason": ""
+    },
+    {
       "id": "4c1845345bc7d924",
       "at": "2026-12-03T14:33:47.259Z",
       "attempts": 1,
@@ -196044,6 +196133,32 @@
   ],
   "hookLog": [
     {
+      "id": "309a9ec13d8bb40a",
+      "at": "2026-12-03T18:10:03.113Z",
+      "route": "booking",
+      "outcome": "updated",
+      "appt": "jrap7JWMAtplbfFLjlBQ",
+      "apptId": "LN0OXx5rFCDhmxABoS21",
+      "contactId": "jrap7JWMAtplbfFLjlBQ",
+      "customer": "Greg C",
+      "car": "DG Reschedule 2017 BMW 3Seires AllAroundTINT 350-60depo",
+      "saleId": "475001cfc331f444",
+      "merged": false
+    },
+    {
+      "id": "47f63003068b3deb",
+      "at": "2026-12-03T17:57:28.258Z",
+      "route": "booking",
+      "outcome": "created",
+      "appt": "VweGnc2cVUpm3aJK7DCi",
+      "apptId": "7pMA7sHz0i7XkUoCKgjY",
+      "contactId": "VweGnc2cVUpm3aJK7DCi",
+      "customer": "Agye Se Etuo",
+      "car": "DG 2008 Honda Civic AllAroundTINT&RemovalBackwindshield 400-60depo ",
+      "saleId": "22a2dd3bd05e852a",
+      "merged": false
+    },
+    {
       "id": "17fee9292a182bd2",
       "at": "2026-12-03T17:44:00.154Z",
       "route": "booking",
@@ -198573,32 +198688,6 @@
       "merged": false
     },
     {
-      "id": "01a7cfb377af149c",
-      "at": "2026-11-27T14:53:24.117Z",
-      "route": "booking",
-      "outcome": "created",
-      "appt": "gLT1nzt9KmPHzXtGIdXS",
-      "apptId": "9tl0TRRl1ojRaossuZd4",
-      "contactId": "gLT1nzt9KmPHzXtGIdXS",
-      "customer": "Gene Hammel",
-      "car": "DG 2026 Hyundai Paliside Ceramic Coating&FWS 499-120depo",
-      "saleId": "17e07709f0055e24",
-      "merged": false
-    },
-    {
-      "id": "54eba735ff9bcc0b",
-      "at": "2026-11-27T14:39:36.333Z",
-      "route": "booking",
-      "outcome": "created",
-      "appt": "dE35ZxHTm20Hx91rih9U",
-      "apptId": "yGVG6hVDhR4slepfYD8U",
-      "contactId": "dE35ZxHTm20Hx91rih9U",
-      "customer": "BOURGEOIS AJAI",
-      "car": "DG 2018 Mazda CX-5 AllAroundTINT 450-60depo",
-      "saleId": "6250121b15a26b3b",
-      "merged": false
-    },
-    {
       "id": "c5a65e8a7e9477c6",
       "at": "2026-11-20T15:17:42.264Z",
       "route": "cancelled",
@@ -198732,8 +198821,8 @@
   ],
   "idsAreAppointments": false,
   "sweepLast": {
-    "at": "2026-12-03T17:43:37.279Z",
-    "found": 297,
+    "at": "2026-12-03T18:33:57.075Z",
+    "found": 299,
     "missing": 0,
     "recovered": 0,
     "problems": []
@@ -198782,7 +198871,7 @@
   "_backup": {
     "shop": "West Berlin, NJ",
     "folder": "west-berlin-nj",
-    "at": "2026-12-03T17:44:06.791Z",
+    "at": "2026-12-03T18:43:51.785Z",
     "build": "2026-12-03-cleanup"
   }
 }
