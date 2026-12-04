@@ -69830,8 +69830,8 @@
       "ghlOpportunityId": "2sLxDzPj9VjooRxdrHBB",
       "upsells": [],
       "status": "arrived",
-      "completed": false,
-      "paid": false,
+      "completed": true,
+      "paid": true,
       "closedAt": "2026-11-20T22:17:38.286Z",
       "closedAtSource": "tracker",
       "closeApptDate": "2026-12-04T18:00:00.000Z",
@@ -69841,8 +69841,10 @@
       "customerEmail": "",
       "contactId": "2sLxDzPj9VjooRxdrHBB",
       "car": "DG 2008 Lexus ES350 3backWindows&Windshieldcoating 199-70depo",
-      "employeeIds": [],
-      "employeeNames": "Unassigned",
+      "employeeIds": [
+        "1050c9240f87fa5f"
+      ],
+      "employeeNames": "Isseyah",
       "salesRepId": "d160346301cc8a3f",
       "salesRepName": "Dmitriy Gumenyuk",
       "isWalkIn": false,
@@ -69862,7 +69864,13 @@
           "at": "2026-11-21T19:09:17.501Z"
         }
       ],
-      "arrivedByComplete": false
+      "arrivedByComplete": false,
+      "paidCard": true,
+      "paymentMethod": "card",
+      "managerHelperIds": [
+        "b17bb44f6faf1ff2"
+      ],
+      "managerHelperNames": "Edward"
     },
     {
       "id": "5c30cf06badbb773",
@@ -72621,16 +72629,7 @@
     {
       "id": "65e4b1b8fd82cdf7",
       "ghlOpportunityId": "Uh1AILhOGtBQRtEV19RE",
-      "upsells": [
-        {
-          "id": "09be79064aea2ae0",
-          "name": "-150 ws",
-          "price": 0,
-          "employeeId": null,
-          "managerId": "b17bb44f6faf1ff2",
-          "salesRepId": null
-        }
-      ],
+      "upsells": [],
       "status": "arrived",
       "completed": true,
       "paid": true,
@@ -73420,7 +73419,7 @@
         }
       ],
       "status": "arrived",
-      "completed": false,
+      "completed": true,
       "paid": false,
       "closedAt": "2026-11-25T16:42:57.038Z",
       "closedAtSource": "tracker",
@@ -73431,8 +73430,11 @@
       "customerEmail": "",
       "contactId": "W7aAQFTU90QeQru9YsSG",
       "car": "DG 2024 Genesis G70 Ceramic Coating&Rims&FWSCoat&AllAroundTint 1059-125",
-      "employeeIds": [],
-      "employeeNames": "Unassigned",
+      "employeeIds": [
+        "f9d9bfc4e797e38b",
+        "1050c9240f87fa5f"
+      ],
+      "employeeNames": "Feso, Isseyah",
       "salesRepId": "d160346301cc8a3f",
       "salesRepName": "Dmitriy Gumenyuk",
       "isWalkIn": false,
@@ -75089,8 +75091,11 @@
       "customerEmail": "",
       "contactId": "6phlYUcSeffRxc2tNpZv",
       "car": "DG 2024 BMW X3 $199-70depo",
-      "employeeIds": [],
-      "employeeNames": "Unassigned",
+      "employeeIds": [
+        "f9d9bfc4e797e38b",
+        "1050c9240f87fa5f"
+      ],
+      "employeeNames": "Feso, Isseyah",
       "salesRepId": "d160346301cc8a3f",
       "salesRepName": "Dmitriy Gumenyuk",
       "isWalkIn": false,
@@ -83257,8 +83262,11 @@
       "customerEmail": "",
       "contactId": "uS1p6KfKANrKZVhUGnjm",
       "car": "NA 2026 Toyota tundra s+rtint nano $399-$50depo",
-      "employeeIds": [],
-      "employeeNames": "Unassigned",
+      "employeeIds": [
+        "ed55d50b916a979a",
+        "273b3cdb8e20e0d1"
+      ],
+      "employeeNames": "Aaron, Angelica",
       "salesRepId": null,
       "salesRepName": "Walk-in (booked by staff)",
       "isWalkIn": true,
@@ -98412,6 +98420,1006 @@
   "ghlRepairCursor": null,
   "ghlRepairFixedCount": 0,
   "auditLog": [
+    {
+      "id": "014e42a9ad203a31",
+      "timestamp": "2026-12-04T19:27:49.226Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 249,
+      "newValue": 0
+    },
+    {
+      "id": "dd36b80f628be96b",
+      "timestamp": "2026-12-04T19:27:49.226Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 249
+    },
+    {
+      "id": "972608ee0a7edd8d",
+      "timestamp": "2026-12-04T19:27:49.225Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "4330d96b209596e2",
+      "timestamp": "2026-12-04T19:27:49.225Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "c1c79aba4f844c3b",
+      "timestamp": "2026-12-04T19:27:49.225Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "a28d9d49b02d4aa1",
+      "timestamp": "2026-12-04T19:27:49.225Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "528cf8ec76d24ebf",
+      "timestamp": "2026-12-04T19:27:49.225Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "e85bd031f304775a",
+      "timestamp": "2026-12-04T19:27:49.225Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "5eb375b9033a50bc",
+      "timestamp": "2026-12-04T19:27:49.192Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "af7703820c7dd727",
+      "timestamp": "2026-12-04T19:27:49.192Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "dcdc22994a03a1f4",
+      "timestamp": "2026-12-04T19:25:44.384Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 249,
+      "newValue": 0
+    },
+    {
+      "id": "c8144182d870db0d",
+      "timestamp": "2026-12-04T19:25:44.383Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 249
+    },
+    {
+      "id": "5caaa7e0437e1e16",
+      "timestamp": "2026-12-04T19:25:44.383Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "69e635f22de5bcf4",
+      "timestamp": "2026-12-04T19:25:44.383Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "34d2e1aadf7c932b",
+      "timestamp": "2026-12-04T19:25:44.383Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "ce4140ed1b679d10",
+      "timestamp": "2026-12-04T19:25:44.382Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "3c0e23f171efdb0d",
+      "timestamp": "2026-12-04T19:25:44.382Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "c682a03e89d9fc6a",
+      "timestamp": "2026-12-04T19:25:44.382Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "ab25d003828ecd7e",
+      "timestamp": "2026-12-04T19:25:44.370Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "b2552dff456eaafb",
+      "timestamp": "2026-12-04T19:25:44.370Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "739d12188ab0cf3a",
+      "timestamp": "2026-12-04T19:22:44.370Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 249,
+      "newValue": 0
+    },
+    {
+      "id": "3d4d383b8c6f7ba0",
+      "timestamp": "2026-12-04T19:22:44.370Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 249
+    },
+    {
+      "id": "f91d487f3fad9449",
+      "timestamp": "2026-12-04T19:22:44.370Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "8523cabf63740755",
+      "timestamp": "2026-12-04T19:22:44.370Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "0a792b3c44643d3d",
+      "timestamp": "2026-12-04T19:22:44.370Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "b765a5e73dde57da",
+      "timestamp": "2026-12-04T19:22:44.370Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "c8f1d47648d9ff60",
+      "timestamp": "2026-12-04T19:22:44.370Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "8cdb7429021a9540",
+      "timestamp": "2026-12-04T19:22:44.370Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "dd74836c9bf82448",
+      "timestamp": "2026-12-04T19:22:44.356Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "a4ea7290aa35b183",
+      "timestamp": "2026-12-04T19:22:44.356Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "7982da8cdab2eaab",
+      "timestamp": "2026-12-04T19:19:44.358Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 249,
+      "newValue": 0
+    },
+    {
+      "id": "011d4d8e684a4ea3",
+      "timestamp": "2026-12-04T19:19:44.358Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 249
+    },
+    {
+      "id": "669a0a4fb8a2bd89",
+      "timestamp": "2026-12-04T19:19:44.358Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "3a78992087b6ddd4",
+      "timestamp": "2026-12-04T19:19:44.358Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "a74b96cb6a565c53",
+      "timestamp": "2026-12-04T19:19:44.358Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "04e3eddb7fc8651c",
+      "timestamp": "2026-12-04T19:19:44.358Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "1e16502fae9461a0",
+      "timestamp": "2026-12-04T19:19:44.357Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "10416ab12f9e119b",
+      "timestamp": "2026-12-04T19:19:44.357Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "7620ab899124b2fd",
+      "timestamp": "2026-12-04T19:19:44.347Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "a9664f6946c49de5",
+      "timestamp": "2026-12-04T19:19:44.347Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "386579f060ad5e02",
+      "timestamp": "2026-12-04T19:18:58.897Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 249,
+      "newValue": 0
+    },
+    {
+      "id": "1756f12b362fa75b",
+      "timestamp": "2026-12-04T19:18:58.897Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 249
+    },
+    {
+      "id": "73ab71f4282434e3",
+      "timestamp": "2026-12-04T19:18:58.896Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "79b58f76960c3cc1",
+      "timestamp": "2026-12-04T19:18:58.896Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "2ad5494a104ac1ae",
+      "timestamp": "2026-12-04T19:18:58.896Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "c9b8fb19d642e885",
+      "timestamp": "2026-12-04T19:18:58.896Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "e9aeb5eb51559447",
+      "timestamp": "2026-12-04T19:18:58.896Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "a3a138603c984bfa",
+      "timestamp": "2026-12-04T19:18:58.896Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "3c61529b83033ff5",
+      "timestamp": "2026-12-04T19:18:58.849Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "423b5911f4c0dd54",
+      "timestamp": "2026-12-04T19:18:58.848Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "977b45d0db154fe3",
+      "timestamp": "2026-12-04T19:16:44.354Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 249,
+      "newValue": 0
+    },
+    {
+      "id": "f45b5a8c4e0dbb62",
+      "timestamp": "2026-12-04T19:16:44.354Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 249
+    },
+    {
+      "id": "094e56ef386a4b9e",
+      "timestamp": "2026-12-04T19:16:44.354Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "3e357449b41ef0fa",
+      "timestamp": "2026-12-04T19:16:44.354Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "218bfd96a3ae9bf6",
+      "timestamp": "2026-12-04T19:16:44.354Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "5759e2ea2d0c1a47",
+      "timestamp": "2026-12-04T19:16:44.354Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "9be36ceb0394284c",
+      "timestamp": "2026-12-04T19:16:44.354Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "a58cb71feaefd3c6",
+      "timestamp": "2026-12-04T19:16:44.354Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "ae63c98dcd135804",
+      "timestamp": "2026-12-04T19:16:44.339Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "5edcb15a27a4fcd8",
+      "timestamp": "2026-12-04T19:16:44.339Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "891e5fc827d8c0db",
+      "timestamp": "2026-12-04T19:13:44.373Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 249,
+      "newValue": 0
+    },
+    {
+      "id": "54fe91585ce369e8",
+      "timestamp": "2026-12-04T19:13:44.373Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 249
+    },
+    {
+      "id": "43872bdbb7497966",
+      "timestamp": "2026-12-04T19:13:44.373Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "929a032750d053fb",
+      "timestamp": "2026-12-04T19:13:44.373Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "92e43a3e1971f0d1",
+      "timestamp": "2026-12-04T19:13:44.373Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "84ac188c09674bd2",
+      "timestamp": "2026-12-04T19:13:44.373Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "84ae13d0a6590ccb",
+      "timestamp": "2026-12-04T19:13:44.369Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "788c5baf272affeb",
+      "timestamp": "2026-12-04T19:13:44.368Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "cf0aad4bb3a4838a",
+      "timestamp": "2026-12-04T19:13:44.349Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "a28f205ce7f34d8e",
+      "timestamp": "2026-12-04T19:13:44.349Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "33be8550c016dcee",
+      "timestamp": "2026-12-04T19:10:44.375Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 249,
+      "newValue": 0
+    },
+    {
+      "id": "0640b7651fd4b8f2",
+      "timestamp": "2026-12-04T19:10:44.375Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 249
+    },
+    {
+      "id": "7c8f3ab747f1e1e2",
+      "timestamp": "2026-12-04T19:10:44.375Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "a41b9f74bb60bc1f",
+      "timestamp": "2026-12-04T19:10:44.375Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "808897b06612dfcd",
+      "timestamp": "2026-12-04T19:10:44.375Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "0528b3431beb6b3d",
+      "timestamp": "2026-12-04T19:10:44.375Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "910f24cc7b1aeef0",
+      "timestamp": "2026-12-04T19:10:44.374Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "ce3eb252b5b83ce1",
+      "timestamp": "2026-12-04T19:10:44.374Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "6f167bd4e5d244a2",
+      "timestamp": "2026-12-04T19:10:44.349Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "af068a7bbd6dca7d",
+      "timestamp": "2026-12-04T19:10:44.349Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "edb62c9fee80c60b",
+      "timestamp": "2026-12-04T19:09:00.508Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 249,
+      "newValue": 0
+    },
+    {
+      "id": "6aa55a0fcf3f3428",
+      "timestamp": "2026-12-04T19:09:00.508Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 249
+    },
+    {
+      "id": "113eaf47bcb58cc9",
+      "timestamp": "2026-12-04T19:09:00.507Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "2c4410553f4a0eb5",
+      "timestamp": "2026-12-04T19:09:00.507Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "f19e6dcb13a8b521",
+      "timestamp": "2026-12-04T19:09:00.507Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "9eaeb2fbd1cf8ed9",
+      "timestamp": "2026-12-04T19:09:00.507Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "1757c61be2af0394",
+      "timestamp": "2026-12-04T19:09:00.507Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "e55dcf91b69caab5",
+      "timestamp": "2026-12-04T19:09:00.507Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "ab36b107e64ff34a",
+      "timestamp": "2026-12-04T19:09:00.476Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "8c1000090182df9f",
+      "timestamp": "2026-12-04T19:09:00.476Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
+    {
+      "id": "52a5c02c49a817de",
+      "timestamp": "2026-12-04T19:07:44.340Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 249,
+      "newValue": 0
+    },
+    {
+      "id": "3c92396a5025ca75",
+      "timestamp": "2026-12-04T19:07:44.340Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "e1545ca30dc0a7c4",
+      "car": "NA 2020 cadilac escalator s+r $249 - $0depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 249
+    },
+    {
+      "id": "7bb60fc4faef104d",
+      "timestamp": "2026-12-04T19:07:44.339Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 499,
+      "newValue": 0
+    },
+    {
+      "id": "ce812ea369589b00",
+      "timestamp": "2026-12-04T19:07:44.339Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "fd97f34e15efdac1",
+      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 499
+    },
+    {
+      "id": "95b9ea05917a29b7",
+      "timestamp": "2026-12-04T19:07:44.339Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 199,
+      "newValue": 0
+    },
+    {
+      "id": "90c34ce4d8960e60",
+      "timestamp": "2026-12-04T19:07:44.339Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "b60015ab85bba479",
+      "car": "MM S+R Toyota Corolla Deposit $50 $199",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 199
+    },
+    {
+      "id": "3eef0e76b59e0ac9",
+      "timestamp": "2026-12-04T19:07:44.339Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 350,
+      "newValue": 0
+    },
+    {
+      "id": "cb427f7b057f810a",
+      "timestamp": "2026-12-04T19:07:44.339Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "6865d4369541758e",
+      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 350
+    },
+    {
+      "id": "e0312dee783aab2e",
+      "timestamp": "2026-12-04T19:07:44.328Z",
+      "actor": "Auto (redo, no charge)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 750,
+      "newValue": 0
+    },
+    {
+      "id": "84fbf61509254642",
+      "timestamp": "2026-12-04T19:07:44.328Z",
+      "actor": "Auto (price from the title)",
+      "saleId": "a191a7d880f98514",
+      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
+      "field": "Base price",
+      "oldValue": 0,
+      "newValue": 750
+    },
     {
       "id": "7008904de0fe4444",
       "timestamp": "2026-12-04T19:04:44.344Z",
@@ -177411,1006 +178419,6 @@
       "field": "Base price",
       "oldValue": 499,
       "newValue": 0
-    },
-    {
-      "id": "2635939ab891bf97",
-      "timestamp": "2026-12-03T11:49:15.748Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "4a196a72a1783522",
-      "timestamp": "2026-12-03T11:49:15.748Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "f28120e979cb930e",
-      "timestamp": "2026-12-03T11:49:15.748Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "a427ae3268ddd8d6",
-      "timestamp": "2026-12-03T11:49:15.748Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "e485576c9b1deb2b",
-      "timestamp": "2026-12-03T11:49:15.748Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "fa9763013b6d3f17",
-      "timestamp": "2026-12-03T11:49:15.739Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "bf09ce08e00b71be",
-      "timestamp": "2026-12-03T11:49:15.738Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "5406af55312d9304",
-      "timestamp": "2026-12-03T11:46:15.754Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "a7fed32a118a6cfb",
-      "timestamp": "2026-12-03T11:46:15.754Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "056a3148ce67d781",
-      "timestamp": "2026-12-03T11:46:15.754Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "e0b94bd2b7fc4179",
-      "timestamp": "2026-12-03T11:46:15.754Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "b96238eaa754b6bd",
-      "timestamp": "2026-12-03T11:46:15.754Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "aa092a194f9eca80",
-      "timestamp": "2026-12-03T11:46:15.754Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "6c1e03c073e756c2",
-      "timestamp": "2026-12-03T11:46:15.738Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "8fcca8ff90918405",
-      "timestamp": "2026-12-03T11:46:15.738Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "8eba16b553da9c8f",
-      "timestamp": "2026-12-03T11:43:15.761Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "457be6364262fd82",
-      "timestamp": "2026-12-03T11:43:15.761Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "89d64ba53bf4c922",
-      "timestamp": "2026-12-03T11:43:15.761Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "b39b2fad6a3a38b3",
-      "timestamp": "2026-12-03T11:43:15.761Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "77934acbe242ec67",
-      "timestamp": "2026-12-03T11:43:15.761Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "5b947d0d009c9e4a",
-      "timestamp": "2026-12-03T11:43:15.760Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "2ca3b7537e8ba457",
-      "timestamp": "2026-12-03T11:43:15.749Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "d1f9759539963154",
-      "timestamp": "2026-12-03T11:43:15.749Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "3cebab81f634d0e4",
-      "timestamp": "2026-12-03T11:40:34.423Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "85ecbf7a914a2b1a",
-      "timestamp": "2026-12-03T11:40:34.423Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "ece6c0dd0de91e3d",
-      "timestamp": "2026-12-03T11:40:34.423Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "e85571fa594f0207",
-      "timestamp": "2026-12-03T11:40:34.423Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "6fa6d77ed5102a0f",
-      "timestamp": "2026-12-03T11:40:34.423Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "900e03fc5c990704",
-      "timestamp": "2026-12-03T11:40:34.423Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "0eac02b13cff3b89",
-      "timestamp": "2026-12-03T11:40:34.385Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "5b67049b576a8160",
-      "timestamp": "2026-12-03T11:40:34.385Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "f8e732464c23654b",
-      "timestamp": "2026-12-03T11:40:15.742Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "59d5f012f0a33f1b",
-      "timestamp": "2026-12-03T11:40:15.742Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "562e452c5ad37b36",
-      "timestamp": "2026-12-03T11:40:15.742Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "13472d7d3a845ca2",
-      "timestamp": "2026-12-03T11:40:15.742Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "dcfce82d61407c58",
-      "timestamp": "2026-12-03T11:40:15.742Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "a0855ec8786d71db",
-      "timestamp": "2026-12-03T11:40:15.741Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "412d0bb0e009c09a",
-      "timestamp": "2026-12-03T11:40:15.732Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "7e732d77449afdcb",
-      "timestamp": "2026-12-03T11:40:15.732Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "731a89109d783ec6",
-      "timestamp": "2026-12-03T11:37:15.746Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "dbad3b007ca6dce7",
-      "timestamp": "2026-12-03T11:37:15.746Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "71d87eaa12ec7312",
-      "timestamp": "2026-12-03T11:37:15.745Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "e0d350fd86da90bd",
-      "timestamp": "2026-12-03T11:37:15.745Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "f9fd74abc9292ad4",
-      "timestamp": "2026-12-03T11:37:15.745Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "f55425d2a4ce00f8",
-      "timestamp": "2026-12-03T11:37:15.745Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "8cc6b1f9790ad717",
-      "timestamp": "2026-12-03T11:37:15.735Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "6101da280ecde65d",
-      "timestamp": "2026-12-03T11:37:15.735Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "1e1755d9d60bf9f1",
-      "timestamp": "2026-12-03T11:34:15.756Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "7b0139fc7959ce14",
-      "timestamp": "2026-12-03T11:34:15.756Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "ae176bf716b33f50",
-      "timestamp": "2026-12-03T11:34:15.756Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "07ae3ebfc01ce008",
-      "timestamp": "2026-12-03T11:34:15.756Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "93143a3881a1a401",
-      "timestamp": "2026-12-03T11:34:15.756Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "b6a817f4f9ced00d",
-      "timestamp": "2026-12-03T11:34:15.756Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "59eb190c219c9c97",
-      "timestamp": "2026-12-03T11:34:15.743Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "e9d5ea84e08d38b2",
-      "timestamp": "2026-12-03T11:34:15.743Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "b0c28629ebb7341c",
-      "timestamp": "2026-12-03T11:31:15.754Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "579119ac899df93b",
-      "timestamp": "2026-12-03T11:31:15.754Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "76eedf4232c7f0cb",
-      "timestamp": "2026-12-03T11:31:15.754Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "dfa5df9473f0b739",
-      "timestamp": "2026-12-03T11:31:15.754Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "c0a6aa8412c56dbf",
-      "timestamp": "2026-12-03T11:31:15.754Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "82e38ea80cd08399",
-      "timestamp": "2026-12-03T11:31:15.754Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "a67f32729f3e5565",
-      "timestamp": "2026-12-03T11:31:15.744Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "c4f31adce720c3bb",
-      "timestamp": "2026-12-03T11:31:15.744Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "ae1a85f4a0607daf",
-      "timestamp": "2026-12-03T11:30:35.778Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "dcb0b61064cb6350",
-      "timestamp": "2026-12-03T11:30:35.778Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "a900f6453127b138",
-      "timestamp": "2026-12-03T11:30:35.778Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "072ad91e83ba3baf",
-      "timestamp": "2026-12-03T11:30:35.778Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "40e4e98eee6a83a3",
-      "timestamp": "2026-12-03T11:30:35.778Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "565d083205b0008c",
-      "timestamp": "2026-12-03T11:30:35.778Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "1f2f19806a0ac402",
-      "timestamp": "2026-12-03T11:30:35.744Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "7794d2da53c00908",
-      "timestamp": "2026-12-03T11:30:35.744Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "97d6f40d4db0780f",
-      "timestamp": "2026-12-03T11:28:15.756Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "aaef71607e2afb88",
-      "timestamp": "2026-12-03T11:28:15.756Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "2f532b19bf090684",
-      "timestamp": "2026-12-03T11:28:15.756Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "19c7c7274567a136",
-      "timestamp": "2026-12-03T11:28:15.756Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "27b7f01d7ba9508d",
-      "timestamp": "2026-12-03T11:28:15.756Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "b6add69aae2b36d3",
-      "timestamp": "2026-12-03T11:28:15.756Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "8077ff79b338509e",
-      "timestamp": "2026-12-03T11:28:15.740Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "5fcb82ea37faf473",
-      "timestamp": "2026-12-03T11:28:15.740Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "a108101f36202e07",
-      "timestamp": "2026-12-03T11:25:15.756Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "335f5c8fd0918e03",
-      "timestamp": "2026-12-03T11:25:15.755Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "ff6c82567d57407a",
-      "timestamp": "2026-12-03T11:25:15.755Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "0105c83df8c21185",
-      "timestamp": "2026-12-03T11:25:15.755Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "007207fdc309f989",
-      "timestamp": "2026-12-03T11:25:15.755Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "85f451e9c96e4426",
-      "timestamp": "2026-12-03T11:25:15.755Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "b5875400eae5d1b4",
-      "timestamp": "2026-12-03T11:25:15.740Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "79e70edb86018a4e",
-      "timestamp": "2026-12-03T11:25:15.740Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "21a59391169631c6",
-      "timestamp": "2026-12-03T11:22:15.744Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "86454536fd997666",
-      "timestamp": "2026-12-03T11:22:15.744Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "1eaef480496e86df",
-      "timestamp": "2026-12-03T11:22:15.744Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "ab1b3d5da8657949",
-      "timestamp": "2026-12-03T11:22:15.744Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "099c6047c51f852b",
-      "timestamp": "2026-12-03T11:22:15.744Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
-    },
-    {
-      "id": "e17551f5566c355f",
-      "timestamp": "2026-12-03T11:22:15.744Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 350
-    },
-    {
-      "id": "6d5a7593e97c864d",
-      "timestamp": "2026-12-03T11:22:15.732Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 750,
-      "newValue": 0
-    },
-    {
-      "id": "ba0dda331c5e47c3",
-      "timestamp": "2026-12-03T11:22:15.730Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "a191a7d880f98514",
-      "car": "DG 2017 Farerri California T Ceramic Coating&Step1 RIMS&Calipers 750-95depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 750
-    },
-    {
-      "id": "545e854903673862",
-      "timestamp": "2026-12-03T11:20:30.990Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 499,
-      "newValue": 0
-    },
-    {
-      "id": "1836555f62dc5557",
-      "timestamp": "2026-12-03T11:20:30.990Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "fd97f34e15efdac1",
-      "car": "NA 2026 Chevy Silverado ceramic coating $499-$150depo",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 499
-    },
-    {
-      "id": "ef15a8690614cd0b",
-      "timestamp": "2026-12-03T11:20:30.990Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 199,
-      "newValue": 0
-    },
-    {
-      "id": "98e03b191eb4dc2e",
-      "timestamp": "2026-12-03T11:20:30.990Z",
-      "actor": "Auto (price from the title)",
-      "saleId": "b60015ab85bba479",
-      "car": "MM S+R Toyota Corolla Deposit $50 $199",
-      "field": "Base price",
-      "oldValue": 0,
-      "newValue": 199
-    },
-    {
-      "id": "4796160fdf2017c9",
-      "timestamp": "2026-12-03T11:20:30.990Z",
-      "actor": "Auto (redo, no charge)",
-      "saleId": "6865d4369541758e",
-      "car": "NA 2018 NISSAN ARMADA allaround $350 -$50depo",
-      "field": "Base price",
-      "oldValue": 350,
-      "newValue": 0
     }
   ],
   "cashEntries": [
@@ -194481,7 +194489,7 @@
   ],
   "idsAreAppointments": false,
   "sweepLast": {
-    "at": "2026-12-04T18:57:49.206Z",
+    "at": "2026-12-04T19:17:48.425Z",
     "found": 294,
     "missing": 0,
     "recovered": 0,
@@ -194593,7 +194601,7 @@
   "_backup": {
     "shop": "West Berlin, NJ",
     "folder": "west-berlin-nj",
-    "at": "2026-12-04T19:07:44.072Z",
-    "build": "2026-12-03-cleanup"
+    "at": "2026-12-04T19:28:04.094Z",
+    "build": "2026-12-04-receiptphoto"
   }
 }
